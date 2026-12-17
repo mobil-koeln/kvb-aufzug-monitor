@@ -218,9 +218,9 @@ make geo       # Stadtteil-Grenzen neu vom Geoportal Köln laden
 
 ## Automatisierung
 
-[`.github/workflows/collect.yml`](.github/workflows/collect.yml) ist alle 15 Minuten geplant: Feeds abrufen, Historie
-fortschreiben, Grafiken und README neu erzeugen, committen. GitHub startet geplante Läufe oft verspätet oder gar nicht.
-Für einen festen Takt muss ein externer Zeitgeber den Workflow über die GitHub-API starten. Über
+[`.github/workflows/collect.yml`](.github/workflows/collect.yml) läuft alle 15 Minuten: Feeds abrufen, Historie
+fortschreiben, Grafiken und README neu erzeugen, committen. Den Takt gibt eine Azure Logic App vor, die den Workflow über
+die GitHub-API startet; GitHubs eigener Zeitplan bleibt als Reserve eingetragen. Über
 *Actions → Update Aufzug data → Run workflow* geht es auch von Hand. Ein Teil der Runner von GitHub
 erreicht den Server der KVB nicht. Solche Läufe zählen nicht, der nächste klappt meist wieder. Erst nach zwei Stunden
 ohne brauchbare Daten schlägt der Lauf fehl.

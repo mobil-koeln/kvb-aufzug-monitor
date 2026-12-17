@@ -5,8 +5,8 @@
 name: Update Aufzug data
 
 on:
-  # GitHub startet geplante Läufe oft verspätet oder lässt sie aus. Für einen festen Takt kann ein externer
-  # Zeitgeber workflow_dispatch über die GitHub-API auslösen (so macht es kvb-rad-analyse).
+  # Den Takt gibt eine Azure Logic App vor (workflow_dispatch über die GitHub-API, :07, :22, :37, :52).
+  # GitHubs eigener Zeitplan startet oft verspätet oder gar nicht und dient nur als Reserve.
   schedule:
     - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
