@@ -29,11 +29,13 @@ class Outages:
         return self.feed_time is not None and now - self.feed_time > timedelta(minutes=STALE_MINUTES)
 
 
-def fetch(name: str, attempts: int = 3) -> bytes:
+def fetch(name: str, attempts: int = 2) -> bytes:
+    # Manche Runner von GitHub bekommen gar keine Verbindung zum Server der KVB. Dann hilft auch Warten nicht:
+    # kurz versuchen, aufgeben, beim nächsten Lauf gibt es einen anderen Runner.
     last: Exception | None = None
     for i in range(attempts):
         try:
-            r = requests.get(KVB_URL.format(name), timeout=30, headers={"User-Agent": USER_AGENT})
+            r = requests.get(KVB_URL.format(name), timeout=(10, 30), headers={"User-Agent": USER_AGENT})
             r.raise_for_status()
             return r.content
         except requests.RequestException as e:
