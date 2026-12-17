@@ -4,12 +4,12 @@ from __future__ import annotations
 
 import sys
 from collections.abc import Callable
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
 from . import feed, store
-from .config import IMPLAUSIBLE_DROP, STATIONS_FEED, TYPES, TZ
+from .config import ALERT_HOURS, IMPLAUSIBLE_DROP, STATIONS_FEED, TYPES, TZ
 
 Fetch = Callable[[str], bytes]
 STATUS_TEXT = {"veraltet": "Feed ist eingefroren", "unplausibel": "Feed meldet plötzlich keine Störung mehr",
@@ -108,11 +108,21 @@ def run(now: datetime | None = None, fetch: Fetch = feed.fetch) -> list[dict]:
     return snaps
 
 
+def problems(snaps: pd.DataFrame) -> list[str]:
+    """Feeds, die seit mehr als ALERT_HOURS Stunden keinen brauchbaren Abruf hatten, mit Grund."""
+    out = []
+    for typ, g in snaps.groupby("typ"):
+        g = g.sort_values("ts")
+        good = g.loc[g["status"] == "ok", "ts"]
+        last = store.parse_ts(g["ts"]).iloc[-1]
+        since = store.parse_ts(good).iloc[-1] if len(good) else None
+        if since is None or last - since > timedelta(hours=ALERT_HOURS):
+            seit = f"seit {since.tz_convert(TZ):%d.%m.%Y, %H:%M} Uhr" if since is not None else "seit Beginn"
+            out.append(f"{TYPES[typ][3]}: {seit} kein brauchbarer Abruf ({STATUS_TEXT[g['status'].iloc[-1]]})")
+    return out
+
+
 def health() -> str | None:
-    """Fehlertext, wenn beim letzten Abruf ein Feed unbrauchbar war, sonst None."""
+    """Fehlertext, wenn ein Feed schon länger unbrauchbar ist, sonst None."""
     snaps = store.read_log("snapshots")
-    if snaps.empty:
-        return "Noch kein Abruf gespeichert"
-    last = snaps[snaps["ts"] == snaps["ts"].max()]
-    bad = [f"{TYPES[s.typ][3]}: {STATUS_TEXT[s.status]}" for s in last.itertuples() if s.status != "ok"]
-    return f"Abruf {last['ts'].iloc[0]}: " + "; ".join(bad) if bad else None
+    return "; ".join(problems(snaps)) or None if len(snaps) else "Noch kein Abruf gespeichert"

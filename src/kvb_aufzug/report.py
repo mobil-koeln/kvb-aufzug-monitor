@@ -10,7 +10,7 @@ import pandas as pd
 
 from . import charts, stats, store
 from .charts import dauer, de, pct
-from .collect import STATUS_TEXT
+from .collect import problems
 from .config import MIN_OBSERVED_HOURS, TYPES, TZ, WINDOW_DAYS, images_dir, root
 
 RAW = "https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/"
@@ -87,7 +87,8 @@ def build(now: datetime | None = None) -> None:
     out = stats.outages(store.read_log("wechsel"), units)
     if len(snaps):
         store.save_outages(out)
-    stand = store.parse_ts(snaps["ts"]).max() if len(snaps) else None
+    good = snaps[snaps["status"] == "ok"]
+    stand = store.parse_ts(good["ts"]).max() if len(good) else None  # letzter brauchbarer Abruf
     until = stand if stand is not None else pd.Timestamp(now)  # bis hier reicht das Wissen über laufende Störungen
     kurz = f"Stand {short_when(stand)}"
     blocks: dict[str, str] = {}
@@ -109,11 +110,8 @@ def build(now: datetime | None = None) -> None:
     # --- Stand ---------------------------------------------------------------
     blocks["lastrun"] = ('<p align="center">' + badge("Stand", when(stand)) + " "
                          + " ".join(badge(f"{TYPES[t][3]} gestört", f"{bad[t]} von {n[t]}", "333333") for t in TYPES) + "</p>")
-    last = snaps[snaps["ts"] == snaps["ts"].max()] if len(snaps) else snaps
-    for s in last.itertuples():
-        if s.status != "ok":
-            blocks["lastrun"] += (f"\n\n> [!WARNING]\n> {TYPES[s.typ][3]}: {STATUS_TEXT[s.status]}. "
-                                  "Gezeigt wird der letzte brauchbare Stand.")
+    for problem in problems(snaps):
+        blocks["lastrun"] += f"\n\n> [!WARNING]\n> {problem}. Gezeigt wird der letzte brauchbare Stand."
 
     longest = running[running["typ"] == "aufzug"].head(1)
     cols = [(f"{bad[t]} von {n[t]}", f"{TYPES[t][3]} gestört") for t in TYPES]
@@ -137,7 +135,8 @@ def build(now: datetime | None = None) -> None:
              de(int((~out["offen"] & (out["typ"] == t)).sum()))),
             ("… typische Dauer (Median)", dauer(float(done[done["typ"] == t]["dauer_h"].median()))),
         )] + [("Haltestellen mit Aufzug oder Fahrtreppe", de(stock["haltestelle_id"].nunique())),
-              (f"Abrufe seit Beginn{begin}", de(snaps["ts"].nunique()))],
+              (f"Abrufe seit Beginn{begin}", de(snaps["ts"].nunique())),
+              ("… davon brauchbar", de(good["ts"].nunique()))],
         ["Kennzahl", "Wert"], "lr",
     )
 

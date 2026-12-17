@@ -82,7 +82,16 @@ def test_report_after_more_than_a_day(project):
 def test_report_warns_about_bad_feed(project):
     collect.run(T0, feeds(T0, ["A1"], aufzugsstoerung=DOWN))
     report.build()
-    assert "[!WARNING]" in (project / "README.md").read_text()
+    assert "[!WARNING]" in (project / "README.md").read_text()  # noch nie ein brauchbarer Abruf
+
+
+def test_stand_is_last_good_poll(project):
+    play([(0, ["A1"])])
+    t = T0 + MIN15
+    collect.run(t, feeds(t, aufzugsstoerung=DOWN, fahrtreppenstoerung=DOWN))
+    report.build()
+    text = (project / "README.md").read_text()
+    assert "Stand: 17. Dezember 2026, 20:00 Uhr" in text and "[!WARNING]" not in text
 
 
 def test_pin_images(project):

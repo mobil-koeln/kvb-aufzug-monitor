@@ -39,10 +39,9 @@ def test_bad_feed_is_not_a_repair(project, status, bad):
     assert snaps[0]["status"] == status and snaps[0]["gestoert"] == 1
     assert snaps[1]["status"] == "ok"  # der andere Feed zählt weiter
     assert broken() == {"A1"}
-    assert "Aufzüge" in collect.health()
+    assert collect.health() is None  # ein einzelner Ausfall ist noch kein Alarm
     t2 = T0 + 2 * MIN15
     collect.run(t2, feeds(t2))
-    assert collect.health() is None
     assert store.read_log("wechsel").iloc[-1]["vorher"] == "2026-12-17T19:00Z"  # letzter brauchbarer Abruf
 
 
@@ -81,3 +80,14 @@ def test_month_rollover_compresses(project):
     collect.run(b, feeds(b))
     assert sorted(p.name for p in (project / "data" / "wechsel").iterdir()) == ["2026-11.csv.gz", "2026-12.csv"]
     assert store.read_log("wechsel")["status"].tolist() == ["defekt", "ok"]
+
+
+def test_health_alerts_only_after_a_while(project):
+    assert collect.health()  # noch kein Abruf
+    collect.run(T0, feeds(T0))
+    for h, alarm in ((1, False), (2, False), (3, True)):
+        t = T0 + timedelta(hours=h)
+        collect.run(t, feeds(t, aufzugsstoerung=DOWN))
+        assert bool(collect.health()) == alarm
+    assert "Aufzüge: seit 17.12.2026, 20:00 Uhr" in collect.health()
+    assert "Fahrtreppen" not in collect.health()

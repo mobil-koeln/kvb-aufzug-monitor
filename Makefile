@@ -30,7 +30,7 @@ watch: ## Alle INTERVAL Sekunden (Standard 900) abrufen, bis Strg+C
 social: ## Social-Preview-Bild (docs/social.png) erzeugen
 	$(UV) kvb-aufzug social
 
-health: ## Prüfen, ob beim letzten Abruf beide Feeds brauchbar waren
+health: ## Prüfen, ob beide Feeds brauchbare Daten liefern
 	$(UV) kvb-aufzug health
 
 test: ## Tests

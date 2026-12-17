@@ -35,7 +35,7 @@ def cmd_health(_):
     if problem:
         print(f"::error::{problem}")
         return 1
-    print("Beide Feeds sind brauchbar")
+    print("Beide Feeds liefern brauchbare Daten")
     return 0
 
 
@@ -62,7 +62,7 @@ def main(argv: list[str] | None = None) -> int:
     r = sub.add_parser("report", help="Statistiken, Grafiken und README erzeugen")
     r.add_argument("--now", help="Stichzeitpunkt (ISO, Standard: jetzt)")
     r.set_defaults(func=cmd_report)
-    sub.add_parser("health", help="Fehlercode 1, wenn ein Feed unbrauchbar war").set_defaults(func=cmd_health)
+    sub.add_parser("health", help="Fehlercode 1, wenn ein Feed schon länger unbrauchbar ist").set_defaults(func=cmd_health)
     sub.add_parser("social", help="Social-Preview-Bild für GitHub erzeugen").set_defaults(func=cmd_social)
     pi = sub.add_parser("pin-images", help="README-Bilder auf einen Commit im Branch images verlinken")
     pi.add_argument("sha", help="Commit-SHA im Branch images")

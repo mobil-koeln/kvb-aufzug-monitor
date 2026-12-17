@@ -81,6 +81,6 @@ jobs:
           exit 1
 
       # Ganz am Ende, damit auch ein schlechter Abruf gespeichert ist: Der Lauf schlägt fehl (und GitHub
-      # benachrichtigt), wenn einer der beiden Störungs-Feeds unbrauchbar war.
+      # benachrichtigt), wenn ein Störungs-Feed seit mehr als zwei Stunden unbrauchbar ist.
       - name: Check feed health
         run: uv run --frozen kvb-aufzug health

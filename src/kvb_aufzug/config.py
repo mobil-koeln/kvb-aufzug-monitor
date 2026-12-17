@@ -29,6 +29,9 @@ STALE_MINUTES = 90
 # Waren zuletzt mindestens so viele Anlagen gestört und meldet der Feed plötzlich keine einzige mehr,
 # ist er vermutlich kaputt. Der Abruf zählt nicht.
 IMPLAUSIBLE_DROP = 10
+# So lange darf ein Feed ohne brauchbaren Abruf bleiben, bevor README und Pipeline warnen. Einzelne Ausfälle sind
+# normal: Ein Teil der Runner von GitHub erreicht den Server der KVB nicht.
+ALERT_HOURS = 2
 # Längere Lücken zwischen zwei brauchbaren Abrufen zählen nicht als beobachtete Zeit.
 MAX_GAP_HOURS = 3
 # Verfügbarkeit: Zeitraum und wie viele Stunden dafür mindestens beobachtet sein müssen.

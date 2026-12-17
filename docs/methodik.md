@@ -44,6 +44,9 @@ Je Feed und Abruf gibt es einen Status. Nur `ok` verändert den Stand ([`collect
 | `veraltet` | Stand des Feeds ist älter als 90 Minuten |
 | `unplausibel` | Zuletzt waren mindestens 10 Anlagen gestört, jetzt meldet der Feed keine einzige |
 
+`fehler` kommt regelmäßig vor: Ein Teil der Runner von GitHub bekommt keine Verbindung zum Server der KVB (Beobachtung vom
+17. Dezember 2026). README und Pipeline warnen deshalb erst nach zwei Stunden ohne brauchbaren Abruf.
+
 Ein leerer Feed trägt keinen Zeitstempel. Friert der Aufzug-Feed in einem Moment ganz ohne Störung ein, fällt das nicht auf.
 
 ## Verfügbarkeit

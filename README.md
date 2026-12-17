@@ -210,7 +210,7 @@ make collect   # einen Abruf machen und die Historie fortschreiben
 make report    # Statistiken, Grafiken und diese README neu erzeugen
 make update    # beides (wie die Pipeline)
 make watch     # alle 15 Minuten abrufen, bis Strg+C
-make health    # prüfen, ob beide Feeds brauchbar waren
+make health    # prüfen, ob beide Feeds brauchbare Daten liefern
 make test      # Tests
 make geo       # Stadtteil-Grenzen neu vom Geoportal Köln laden
 ```
@@ -220,7 +220,9 @@ make geo       # Stadtteil-Grenzen neu vom Geoportal Köln laden
 [`.github/workflows/collect.yml`](.github/workflows/collect.yml) ist alle 15 Minuten geplant: Feeds abrufen, Historie
 fortschreiben, Grafiken und README neu erzeugen, committen. GitHub startet geplante Läufe oft verspätet oder gar nicht.
 Für einen festen Takt muss ein externer Zeitgeber den Workflow über die GitHub-API starten. Über
-*Actions → Update Aufzug data → Run workflow* geht es auch von Hand. War ein Feed unbrauchbar, schlägt der Lauf fehl.
+*Actions → Update Aufzug data → Run workflow* geht es auch von Hand. Ein Teil der Runner von GitHub
+erreicht den Server der KVB nicht. Solche Läufe zählen nicht, der nächste klappt meist wieder. Erst nach zwei Stunden
+ohne brauchbare Daten schlägt der Lauf fehl.
 
 ## Mitmachen
 
