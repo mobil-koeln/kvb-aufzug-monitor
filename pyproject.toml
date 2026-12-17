@@ -1,0 +1,30 @@
+[project]
+name = "kvb-aufzug"
+version = "0.1.0"
+description = "Offenes Datenprodukt zu Störungen an Aufzügen und Fahrtreppen der KVB in Köln"
+authors = [
+    { name = "Sebastian Messingfeld" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "shapely>=2.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[project.scripts]
+kvb-aufzug = "kvb_aufzug.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

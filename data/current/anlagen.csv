@@ -1,0 +1,330 @@
+typ,id,haltestelle_id,haltestelle,lat,lng,bestand,status,first_seen
+aufzug,001-01,36,Hansaring,50.94873,6.95174,1,ok,2026-12-17T21:20Z
+aufzug,001-02,36,Hansaring,50.94884,6.95164,1,ok,2026-12-17T21:20Z
+aufzug,002-01,35,Ebertplatz,50.95083,6.95937,1,ok,2026-12-17T21:20Z
+aufzug,002-02,35,Ebertplatz,50.95078,6.95906,1,ok,2026-12-17T21:20Z
+aufzug,006-01,304,Florastr.,50.96433,6.95383,1,ok,2026-12-17T21:20Z
+aufzug,006-02,304,Florastr.,50.96454,6.95362,1,ok,2026-12-17T21:20Z
+aufzug,007-01,303,Neusser Str./Gürtel,50.97241,6.95126,1,ok,2026-12-17T21:20Z
+aufzug,007-02,303,Neusser Str./Gürtel,50.97226,6.95151,1,ok,2026-12-17T21:20Z
+aufzug,011-01,752,Dom/Hbf,50.94178,6.95781,1,ok,2026-12-17T21:20Z
+aufzug,011-02,752,Dom/Hbf,50.94194,6.95774,1,ok,2026-12-17T21:20Z
+aufzug,011-03,752,Dom/Hbf,50.94185,6.95765,1,ok,2026-12-17T21:20Z
+aufzug,011-04,752,Dom/Hbf,50.94218,6.95844,1,defekt,2026-12-17T21:20Z
+aufzug,012-01,9,Breslauer Platz/Hbf,50.9443,6.95856,1,ok,2026-12-17T21:20Z
+aufzug,012-02,9,Breslauer Platz/Hbf,50.94437,6.95885,1,ok,2026-12-17T21:20Z
+aufzug,013-01,6,Rathaus,50.93856,6.95967,1,ok,2026-12-17T21:20Z
+aufzug,014-01,1,Heumarkt,50.93507,6.9575,1,ok,2026-12-17T21:20Z
+aufzug,014-02,1,Heumarkt,50.93549,6.95796,1,ok,2026-12-17T21:20Z
+aufzug,016-01,11,Severinstr.,50.92896,6.95727,1,ok,2026-12-17T21:20Z
+aufzug,016-02,11,Severinstr.,50.92907,6.95706,1,ok,2026-12-17T21:20Z
+aufzug,016-03,11,Severinstr.,50.92919,6.957,1,ok,2026-12-17T21:20Z
+aufzug,016-04,11,Severinstr.,50.92938,6.95714,1,ok,2026-12-17T21:20Z
+aufzug,017-01,894,Kartäuserhof,50.92495,6.95843,1,ok,2026-12-17T21:20Z
+aufzug,018-01,18,Chlodwigplatz,50.92133,6.95955,1,ok,2026-12-17T21:20Z
+aufzug,019-01,20,Bonner Wall,50.9161,6.96094,1,ok,2026-12-17T21:20Z
+aufzug,019-02,20,Bonner Wall,50.91612,6.96118,1,ok,2026-12-17T21:20Z
+aufzug,021-01,7,Appellhofplatz,50.93945,6.95065,1,ok,2026-12-17T21:20Z
+aufzug,021-02,7,Appellhofplatz,50.93956,6.95044,1,ok,2026-12-17T21:20Z
+aufzug,033-01,3,Poststr.,50.93206,6.95007,1,ok,2026-12-17T21:20Z
+aufzug,033-02,3,Poststr.,50.93206,6.94994,1,ok,2026-12-17T21:20Z
+aufzug,034-01,2,Neumarkt,50.93539,6.94925,1,ok,2026-12-17T21:20Z
+aufzug,034-02,2,Neumarkt,50.93533,6.94895,1,ok,2026-12-17T21:20Z
+aufzug,034-03,2,Neumarkt,50.93581,6.94878,1,ok,2026-12-17T21:20Z
+aufzug,034-04,2,Neumarkt,50.93655,6.94886,1,defekt,2026-12-17T21:20Z
+aufzug,042-01,384,Heimersdorf,51.01235,6.90655,1,ok,2026-12-17T21:20Z
+aufzug,042-02,384,Heimersdorf,51.01231,6.9064,1,ok,2026-12-17T21:20Z
+aufzug,060-01,570,Mülheim Wiener Platz,50.96156,7.00526,1,ok,2026-12-17T21:20Z
+aufzug,060-02,570,Mülheim Wiener Platz,50.96185,7.00424,1,ok,2026-12-17T21:20Z
+aufzug,061-01,572,Bf Mülheim,50.95698,7.01284,1,ok,2026-12-17T21:20Z
+aufzug,061-02,572,Bf Mülheim,50.95722,7.01206,1,ok,2026-12-17T21:20Z
+aufzug,072-01,317,Amsterdamer Str./Gürtel,50.97091,6.9691,1,ok,2026-12-17T21:20Z
+aufzug,072-02,317,Amsterdamer Str./Gürtel,50.9708,6.9691,1,ok,2026-12-17T21:20Z
+aufzug,076-01,314,Boltensternstr.,50.96264,6.98171,1,ok,2026-12-17T21:20Z
+aufzug,076-02,314,Boltensternstr.,50.96273,6.98162,1,ok,2026-12-17T21:20Z
+aufzug,083-01,802,Bf Deutz/Messe,50.9397,6.97857,1,ok,2026-12-17T21:20Z
+aufzug,083-02,802,Bf Deutz/Messe,50.93955,6.97854,1,ok,2026-12-17T21:20Z
+aufzug,083-03,802,Bf Deutz/Messe,50.9394,6.97887,1,ok,2026-12-17T21:20Z
+aufzug,091-01,512,Kalk Post,50.93759,6.99806,1,ok,2026-12-17T21:20Z
+aufzug,091-02,512,Kalk Post,50.93747,6.99884,1,ok,2026-12-17T21:20Z
+aufzug,092-01,513,Kalk Kapelle,50.93891,7.00816,1,ok,2026-12-17T21:20Z
+aufzug,092-02,513,Kalk Kapelle,50.93873,7.00825,1,ok,2026-12-17T21:20Z
+aufzug,093-01,521,Vingst,50.93287,7.02109,1,ok,2026-12-17T21:20Z
+aufzug,093-02,521,Vingst,50.93276,7.02108,1,ok,2026-12-17T21:20Z
+aufzug,100-01,665,Bensberg,50.96377,7.16141,1,ok,2026-12-17T21:20Z
+aufzug,141-01,27,Rudolfplatz,50.93626,6.93915,1,ok,2026-12-17T21:20Z
+aufzug,141-02,27,Rudolfplatz,50.93613,6.93884,1,ok,2026-12-17T21:20Z
+aufzug,143-01,32,Christophstr./Mediapark,50.94452,6.94231,1,ok,2026-12-17T21:20Z
+aufzug,143-02,32,Christophstr./Mediapark,50.94461,6.94214,1,ok,2026-12-17T21:20Z
+aufzug,153-01,264,Akazienweg,50.96069,6.89396,1,ok,2026-12-17T21:20Z
+aufzug,154-01,262,Rochusplatz,50.95699,6.90229,1,ok,2026-12-17T21:20Z
+aufzug,155-01,255,Leyendeckerstr.,50.95485,6.90867,1,ok,2026-12-17T21:20Z
+aufzug,156-01,251,Venloer Str./Gürtel,50.9506,6.91607,1,ok,2026-12-17T21:20Z
+aufzug,157-01,237,Körnerstr.,50.94819,6.92061,1,ok,2026-12-17T21:20Z
+aufzug,158-01,236,Piusstr.,50.94607,6.92572,1,ok,2026-12-17T21:20Z
+aufzug,159-01,867,Hans-Böckler-Platz/Bf West,50.9433,6.93371,1,ok,2026-12-17T21:20Z
+aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T21:20Z
+fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
+fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
+fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
+fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
+fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
+fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-52,305,Lohsestr.,50.95856,6.95519,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-53,305,Lohsestr.,50.95774,6.95558,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-54,305,Lohsestr.,50.9577,6.95535,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
+fahrtreppe,006-58,304,Florastr.,50.96384,6.95375,1,ok,2026-12-17T21:20Z
+fahrtreppe,007-51,303,Neusser Str./Gürtel,50.97219,6.95128,1,ok,2026-12-17T21:20Z
+fahrtreppe,007-52,303,Neusser Str./Gürtel,50.97225,6.95121,1,ok,2026-12-17T21:20Z
+fahrtreppe,007-53,303,Neusser Str./Gürtel,50.9723,6.95166,1,ok,2026-12-17T21:20Z
+fahrtreppe,007-54,303,Neusser Str./Gürtel,50.97236,6.95111,1,ok,2026-12-17T21:20Z
+fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,defekt,2026-12-17T21:20Z
+fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-61,9,Breslauer Platz/Hbf,50.94407,6.95932,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-62,9,Breslauer Platz/Hbf,50.94405,6.9593,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,defekt,2026-12-17T21:20Z
+fahrtreppe,013-51,6,Rathaus,50.938,6.9598,1,ok,2026-12-17T21:20Z
+fahrtreppe,013-52,6,Rathaus,50.938,6.95977,1,ok,2026-12-17T21:20Z
+fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
+fahrtreppe,013-62,6,Rathaus,50.93798,6.9597,1,ok,2026-12-17T21:20Z
+fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-53,1,Heumarkt,50.93527,6.95647,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-61,1,Heumarkt,50.93551,6.95842,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-62,1,Heumarkt,50.93554,6.9584,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-63,1,Heumarkt,50.93542,6.95848,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-64,1,Heumarkt,50.93539,6.9585,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-65,1,Heumarkt,50.9352,6.95727,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-66,1,Heumarkt,50.93522,6.95726,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-71,1,Heumarkt,50.93545,6.95795,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-72,1,Heumarkt,50.93544,6.95797,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-73,1,Heumarkt,50.93507,6.95757,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-74,1,Heumarkt,50.93508,6.95754,1,ok,2026-12-17T21:20Z
+fahrtreppe,016-51,11,Severinstr.,50.92882,6.95751,1,ok,2026-12-17T21:20Z
+fahrtreppe,016-52,11,Severinstr.,50.9288,6.95745,1,defekt,2026-12-17T21:20Z
+fahrtreppe,016-53,11,Severinstr.,50.92889,6.95734,1,defekt,2026-12-17T21:20Z
+fahrtreppe,016-61,11,Severinstr.,50.92963,6.95712,1,ok,2026-12-17T21:20Z
+fahrtreppe,016-62,11,Severinstr.,50.92885,6.95731,1,defekt,2026-12-17T21:20Z
+fahrtreppe,016-63,11,Severinstr.,50.9288,6.95731,1,ok,2026-12-17T21:20Z
+fahrtreppe,016-64,11,Severinstr.,50.92963,6.95707,1,ok,2026-12-17T21:20Z
+fahrtreppe,017-51,894,Kartäuserhof,50.92466,6.95852,1,ok,2026-12-17T21:20Z
+fahrtreppe,017-52,894,Kartäuserhof,50.92466,6.9585,1,ok,2026-12-17T21:20Z
+fahrtreppe,017-61,894,Kartäuserhof,50.92514,6.95839,1,ok,2026-12-17T21:20Z
+fahrtreppe,017-62,894,Kartäuserhof,50.92513,6.95837,1,defekt,2026-12-17T21:20Z
+fahrtreppe,017-63,894,Kartäuserhof,50.92476,6.95848,1,ok,2026-12-17T21:20Z
+fahrtreppe,017-64,894,Kartäuserhof,50.92477,6.9585,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-51,18,Chlodwigplatz,50.92175,6.95933,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-52,18,Chlodwigplatz,50.92122,6.95993,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-53,18,Chlodwigplatz,50.92111,6.95998,1,defekt,2026-12-17T21:20Z
+fahrtreppe,018-54,18,Chlodwigplatz,50.9208,6.95978,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-55,18,Chlodwigplatz,50.92092,6.95934,1,defekt,2026-12-17T21:20Z
+fahrtreppe,018-56,18,Chlodwigplatz,50.92121,6.95935,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-57,18,Chlodwigplatz,50.92175,6.95928,1,defekt,2026-12-17T21:20Z
+fahrtreppe,018-61,18,Chlodwigplatz,50.92153,6.95952,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-62,18,Chlodwigplatz,50.92111,6.95958,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-63,18,Chlodwigplatz,50.92112,6.95964,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-64,18,Chlodwigplatz,50.92152,6.95946,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-51,20,Bonner Wall,50.91643,6.96121,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-52,20,Bonner Wall,50.91567,6.96135,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-53,20,Bonner Wall,50.91571,6.96103,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-54,20,Bonner Wall,50.91649,6.96087,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-61,20,Bonner Wall,50.9163,6.96114,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-62,20,Bonner Wall,50.91595,6.96124,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-63,20,Bonner Wall,50.91592,6.96098,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-64,20,Bonner Wall,50.91627,6.96088,1,ok,2026-12-17T21:20Z
+fahrtreppe,021-55,7,Appellhofplatz,50.94011,6.95055,1,ok,2026-12-17T21:20Z
+fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
+fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
+fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-53,7,Appellhofplatz,50.94121,6.95036,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-54,7,Appellhofplatz,50.94114,6.95087,1,ok,2026-12-17T21:20Z
+fahrtreppe,033-51,3,Poststr.,50.93124,6.95019,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-51,2,Neumarkt,50.93641,6.94862,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-52,2,Neumarkt,50.93646,6.94862,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
+fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,ok,2026-12-17T21:20Z
+fahrtreppe,051-51,317,Amsterdamer Str./Gürtel,50.9708,6.96879,1,ok,2026-12-17T21:20Z
+fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12-17T21:20Z
+fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
+fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T21:20Z
+fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
+fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21:20Z
+fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
+fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
+fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
+fahrtreppe,060-52,570,Mülheim Wiener Platz,50.9618,7.00446,1,ok,2026-12-17T21:20Z
+fahrtreppe,060-53,570,Mülheim Wiener Platz,50.96154,7.0052,1,defekt,2026-12-17T21:20Z
+fahrtreppe,060-54,570,Mülheim Wiener Platz,50.96156,7.00521,1,defekt,2026-12-17T21:20Z
+fahrtreppe,060-55,570,Mülheim Wiener Platz,50.96167,7.00411,1,ok,2026-12-17T21:20Z
+fahrtreppe,060-56,570,Mülheim Wiener Platz,50.96167,7.00413,1,ok,2026-12-17T21:20Z
+fahrtreppe,060-57,570,Mülheim Wiener Platz,50.9623,7.00395,1,ok,2026-12-17T21:20Z
+fahrtreppe,061-51,572,Bf Mülheim,50.95731,7.01184,1,ok,2026-12-17T21:20Z
+fahrtreppe,061-52,572,Bf Mülheim,50.95728,7.01181,1,ok,2026-12-17T21:20Z
+fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,ok,2026-12-17T21:20Z
+fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
+fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-55,1,Heumarkt,50.93598,6.96021,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-52,802,Bf Deutz/Messe,50.93974,6.97855,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-53,802,Bf Deutz/Messe,50.93935,6.97903,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-54,802,Bf Deutz/Messe,50.93931,6.97873,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-56,802,Bf Deutz/Messe,50.93936,6.97859,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-57,802,Bf Deutz/Messe,50.93938,6.97855,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-58,802,Bf Deutz/Messe,50.93951,6.97847,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-59,802,Bf Deutz/Messe,50.93953,6.97847,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-60,802,Bf Deutz/Messe,50.93958,6.97733,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-61,802,Bf Deutz/Messe,50.9398,6.97735,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
+fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
+fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,ok,2026-12-17T21:20Z
+fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-17T21:20Z
+fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-51,512,Kalk Post,50.93741,6.99873,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-52,512,Kalk Post,50.93766,6.99879,1,defekt,2026-12-17T21:20Z
+fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,defekt,2026-12-17T21:20Z
+fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
+fahrtreppe,092-54,513,Kalk Kapelle,50.9391,7.00859,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,defekt,2026-12-17T21:20Z
+fahrtreppe,092-56,513,Kalk Kapelle,50.93896,7.00833,1,ok,2026-12-17T21:20Z
+fahrtreppe,093-51,521,Vingst,50.9327,7.0214,1,ok,2026-12-17T21:20Z
+fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
+fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
+fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,defekt,2026-12-17T21:20Z
+fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
+fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
+fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
+fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-60,27,Rudolfplatz,50.93621,6.93929,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-52,30,Friesenplatz,50.94037,6.9398,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-54,30,Friesenplatz,50.94028,6.94008,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-56,30,Friesenplatz,50.94073,6.94022,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-57,30,Friesenplatz,50.94079,6.9399,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-58,30,Friesenplatz,50.94079,6.93986,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-59,30,Friesenplatz,50.94063,6.94,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-60,30,Friesenplatz,50.9406,6.93999,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-61,30,Friesenplatz,50.94043,6.93994,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-62,30,Friesenplatz,50.9404,6.93992,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-63,30,Friesenplatz,50.94035,6.94015,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-64,30,Friesenplatz,50.94035,6.94013,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-65,30,Friesenplatz,50.94038,6.93971,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-66,30,Friesenplatz,50.94039,6.93967,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-67,30,Friesenplatz,50.94075,6.93986,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-68,30,Friesenplatz,50.94075,6.9399,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-69,30,Friesenplatz,50.94066,6.94013,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-70,30,Friesenplatz,50.94066,6.94018,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-71,30,Friesenplatz,50.94026,6.93973,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-72,30,Friesenplatz,50.94026,6.93975,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-73,30,Friesenplatz,50.94077,6.94018,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-74,30,Friesenplatz,50.94077,6.9402,1,ok,2026-12-17T21:20Z
+fahrtreppe,143-51,32,Christophstr./Mediapark,50.94461,6.94258,1,ok,2026-12-17T21:20Z
+fahrtreppe,143-52,32,Christophstr./Mediapark,50.9446,6.9426,1,ok,2026-12-17T21:20Z
+fahrtreppe,143-53,32,Christophstr./Mediapark,50.94474,6.94227,1,defekt,2026-12-17T21:20Z
+fahrtreppe,143-54,32,Christophstr./Mediapark,50.94475,6.94225,1,defekt,2026-12-17T21:20Z
+fahrtreppe,153-51,264,Akazienweg,50.96077,6.89398,1,ok,2026-12-17T21:20Z
+fahrtreppe,153-52,264,Akazienweg,50.96064,6.89382,1,ok,2026-12-17T21:20Z
+fahrtreppe,153-53,264,Akazienweg,50.9605,6.89429,1,ok,2026-12-17T21:20Z
+fahrtreppe,153-54,264,Akazienweg,50.96051,6.8943,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,defekt,2026-12-17T21:20Z
+fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-56,262,Rochusplatz,50.95723,6.90181,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-57,262,Rochusplatz,50.95709,6.90169,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-51,255,Leyendeckerstr.,50.9545,6.90985,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-52,255,Leyendeckerstr.,50.95447,6.90982,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
+fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,defekt,2026-12-17T21:20Z
+fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-60,251,Venloer Str./Gürtel,50.95034,6.91649,1,ok,2026-12-17T21:20Z
+fahrtreppe,157-51,237,Körnerstr.,50.94847,6.92011,1,ok,2026-12-17T21:20Z
+fahrtreppe,157-52,237,Körnerstr.,50.94811,6.92069,1,ok,2026-12-17T21:20Z
+fahrtreppe,157-53,237,Körnerstr.,50.94826,6.92048,1,ok,2026-12-17T21:20Z
+fahrtreppe,157-54,237,Körnerstr.,50.94825,6.92047,1,ok,2026-12-17T21:20Z
+fahrtreppe,158-51,236,Piusstr.,50.94614,6.92567,1,defekt,2026-12-17T21:20Z
+fahrtreppe,158-52,236,Piusstr.,50.94583,6.92613,1,defekt,2026-12-17T21:20Z
+fahrtreppe,158-53,236,Piusstr.,50.94592,6.92602,1,ok,2026-12-17T21:20Z
+fahrtreppe,158-54,236,Piusstr.,50.94593,6.92603,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,defekt,2026-12-17T21:20Z
+fahrtreppe,159-52,867,Hans-Böckler-Platz/Bf West,50.94367,6.93296,1,defekt,2026-12-17T21:20Z
+fahrtreppe,159-53,867,Hans-Böckler-Platz/Bf West,50.94361,6.93302,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-54,867,Hans-Böckler-Platz/Bf West,50.94358,6.933,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-55,867,Hans-Böckler-Platz/Bf West,50.9435,6.93291,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-56,867,Hans-Böckler-Platz/Bf West,50.94347,6.93289,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-57,867,Hans-Böckler-Platz/Bf West,50.94359,6.93257,1,ok,2026-12-17T21:20Z

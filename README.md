@@ -1,0 +1,237 @@
+# KVB-Aufzug-Monitor · Köln
+
+<!-- generated:lastrun -->
+<p align="center"><img src="https://img.shields.io/badge/Stand-17.%20Dezember%202026%2C%2022%3A20%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 17. Dezember 2026, 22:20 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-2%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 2 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-59%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 59 von 264"></p>
+<!-- /generated:lastrun -->
+
+Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
+*jetzt* gestört sind. Läuft eine Anlage wieder, verschwindet die Meldung. Diese Pipeline schreibt mit, **wann eine
+Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
+
+* **Was gerade gestört ist:** alle gemeldeten Aufzüge und Fahrtreppen, als Karte und Tabelle.
+* **Wie lange es dauert:** die längsten laufenden Störungen und die typische Dauer.
+* **Wie zuverlässig es ist:** Verfügbarkeit je Haltestelle in den letzten 30 Tagen.
+* **Offene Historie:** jede Störung mit Beginn, Ende und Dauer als CSV in [`data/`](data).
+
+> [!IMPORTANT]
+> **Inoffiziell.** Dieses Projekt ist privat und gehört nicht zur KVB. Verlass dich für eine Fahrt nicht allein auf diese
+> Seite: Sie kann veraltet sein. Den aktuellen Stand gibt es bei der [KVB](https://www.kvb.koeln/).
+
+<p align="center"><a href="https://to.messeb.com/contact"><img src="https://img.shields.io/badge/-messingfeld-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDEgMSAwLTQuMTI1IDIuMDYyIDIuMDYyIDAgMCAxIDAgNC4xMjV6TTcuMTE5IDIwLjQ1MkgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn: messingfeld"></a></p>
+
+## Auf einen Blick
+
+<p align="center">
+  <img src="docs/images/auf-einen-blick.svg" width="800"
+       alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
+</p>
+
+<details>
+<summary>Alle Kennzahlen als Tabelle</summary>
+
+<!-- generated:kennzahlen -->
+| Kennzahl | Wert |
+| :--- | ---: |
+| Aufzüge gestört | 2 von 65 |
+| Aufzüge verfügbar, Ø der letzten 30 Tage | 96,9 % |
+| Beendete Störungen an Aufzügen seit Beginn | 0 |
+| … typische Dauer (Median) | – |
+| Fahrtreppen gestört | 59 von 264 |
+| Fahrtreppen verfügbar, Ø der letzten 30 Tage | 77,7 % |
+| Beendete Störungen an Fahrtreppen seit Beginn | 0 |
+| … typische Dauer (Median) | – |
+| Haltestellen mit Aufzug oder Fahrtreppe | 42 |
+| Abrufe seit Beginn (17. Dezember 2026) | 1 |
+<!-- /generated:kennzahlen -->
+
+</details>
+
+## Was ist gerade gestört?
+
+<p align="center">
+  <img src="docs/images/karte.svg" width="800"
+       alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
+</p>
+
+### Aufzüge
+
+<!-- generated:aufzug-gestoert -->
+| Haltestelle | Aufzug | gestört seit | Dauer bisher |
+| :--- | :--- | :--- | ---: |
+| Dom/Hbf | `011-04` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Neumarkt | `034-04` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+<!-- /generated:aufzug-gestoert -->
+
+### Fahrtreppen
+
+<details>
+<summary>Alle gestörten Fahrtreppen als Tabelle</summary>
+
+<!-- generated:fahrtreppe-gestoert -->
+| Haltestelle | Fahrtreppe | gestört seit | Dauer bisher |
+| :--- | :--- | :--- | ---: |
+| Amsterdamer Str./Gürtel | `051-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Appellhofplatz | `021-57` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bensberg | `100-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-55` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-56` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-57` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-58` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-59` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Bf Deutz/Messe | `083-63` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-61` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-62` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-65` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Breslauer Platz/Hbf | `012-67` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Chlodwigplatz | `018-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Chlodwigplatz | `018-55` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Chlodwigplatz | `018-57` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Christophstr./Mediapark | `143-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Christophstr./Mediapark | `143-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Dom/Hbf | `011-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Dom/Hbf | `011-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Dom/Hbf | `011-57` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Ebertplatz | `002-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Escher Str. | `054-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Florastr. | `006-56` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Friesenplatz | `142-56` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Friesenplatz | `142-60` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Fuldaer Str. | `095-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Hans-Böckler-Platz/Bf West | `159-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Hans-Böckler-Platz/Bf West | `159-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Hansaring | `001-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Hansaring | `001-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Heumarkt | `081-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Kalk Kapelle | `092-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Kalk Kapelle | `092-55` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Kalk Post | `091-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Kalk Post | `091-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Kartäuserhof | `017-62` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Lohsestr. | `005-56` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Mülheim Wiener Platz | `060-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Mülheim Wiener Platz | `060-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Neumarkt | `034-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Neusser Str./Gürtel | `007-55` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Piusstr. | `158-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Piusstr. | `158-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Poststr. | `033-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Rochusplatz | `154-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Rudolfplatz | `141-51` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Rudolfplatz | `141-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Rudolfplatz | `141-60` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Severinstr. | `016-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Severinstr. | `016-53` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Severinstr. | `016-62` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Venloer Str./Gürtel | `156-54` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Venloer Str./Gürtel | `156-57` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+| Vingst | `093-52` | vor Do 17.12., 22:20 Uhr | mindestens 0 Min. |
+<!-- /generated:fahrtreppe-gestoert -->
+
+</details>
+
+## Wie lange dauert es?
+
+<p align="center">
+  <img src="docs/images/dauer.svg" width="800"
+       alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
+</p>
+
+„Mindestens“ und „≥“ heißen: Die Anlage war schon beim ersten Abruf gestört. Der wahre Beginn ist unbekannt.
+
+<details>
+<summary>Die 20 zuletzt beendeten Störungen</summary>
+
+<!-- generated:beendet -->
+_Noch keine beendete Störung aufgezeichnet._
+<!-- /generated:beendet -->
+
+</details>
+
+## Wie zuverlässig sind die Haltestellen?
+
+<p align="center">
+  <img src="docs/images/verfuegbarkeit.svg" width="800"
+       alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
+</p>
+
+Verfügbarkeit ist der Anteil der beobachteten Zeit ohne gemeldete Störung, sortiert nach allen Anlagen einer Haltestelle
+zusammen. Den Grund einer Störung nennt der Feed nicht:
+Auch eine geplante Wartung oder Sanierung kann darin stecken.
+
+<details>
+<summary>Alle Haltestellen als Tabelle</summary>
+
+<!-- generated:verfuegbarkeit -->
+_Auswertung ab 24 Stunden Messzeit._
+<!-- /generated:verfuegbarkeit -->
+
+</details>
+
+## Verlauf
+
+<p align="center">
+  <img src="docs/images/verlauf.svg" width="800"
+       alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
+</p>
+
+<details>
+<summary>Die letzten 14 Tage als Tabelle</summary>
+
+<!-- generated:verlauf -->
+| Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
+| :--- | ---: | ---: | ---: |
+| Do 17.12. | 3,1 % | 22,3 % | 1 |
+<!-- /generated:verlauf -->
+
+</details>
+
+## So wird gerechnet
+
+* Der Feed nennt nur, was gerade gestört ist, nicht seit wann. **Beginn** ist der erste Abruf mit der Störung, **Ende** der
+  erste Abruf ohne sie. Beide Zeiten sind so genau wie der Abstand zweier Abrufe.
+* Ist ein Feed nicht erreichbar, eingefroren oder plötzlich leer, **zählt der Abruf nicht**. Ein Ausfall des Feeds sieht
+  sonst aus wie eine Reparatur.
+* Lücken von mehr als drei Stunden zwischen zwei Abrufen zählen nicht als beobachtete Zeit.
+* Tage zählen in **Berliner Zeit**.
+
+Mehr dazu in [docs/methodik.md](docs/methodik.md), die Datenablage steht in [docs/daten.md](docs/daten.md).
+
+## Selbst ausführen
+
+Voraussetzung ist [uv](https://docs.astral.sh/uv/).
+
+```sh
+make setup     # Abhängigkeiten installieren (uv sync)
+make collect   # einen Abruf machen und die Historie fortschreiben
+make report    # Statistiken, Grafiken und diese README neu erzeugen
+make update    # beides (wie die Pipeline)
+make watch     # alle 15 Minuten abrufen, bis Strg+C
+make health    # prüfen, ob beide Feeds brauchbar waren
+make test      # Tests
+make geo       # Stadtteil-Grenzen neu vom Geoportal Köln laden
+```
+
+## Automatisierung
+
+[`.github/workflows/collect.yml`](.github/workflows/collect.yml) ist alle 15 Minuten geplant: Feeds abrufen, Historie
+fortschreiben, Grafiken und README neu erzeugen, committen. GitHub startet geplante Läufe oft verspätet oder gar nicht.
+Für einen festen Takt muss ein externer Zeitgeber den Workflow über die GitHub-API starten. Über
+*Actions → Update Aufzug data → Run workflow* geht es auch von Hand. War ein Feed unbrauchbar, schlägt der Lauf fehl.
+
+## Mitmachen
+
+Fehler gefunden oder eine Idee? Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Hilfe steht in [SUPPORT.md](SUPPORT.md),
+Änderungen im [CHANGELOG.md](CHANGELOG.md).
+
+## Quellen und Lizenz
+
+* **Störungen und Anlagen:** [Open-Data-Angebot der KVB](https://www.kvb.koeln/service/open_data.html). Die KVB nennt dafür
+  keine Lizenz. Dieses Projekt veröffentlicht daraus abgeleitete Störungszeiten und Statistiken, nicht die Feeds selbst.
+* **Stadtteile:** [Geoportal der Stadt Köln](https://geoportal.stadt-koeln.de/), Dienst *Basiskarten/kgg*, Ebene *Stadtteil*.
+* **Code:** MIT-Lizenz, siehe [LICENSE](LICENSE).
+
+Dieses Projekt ist privat und steht in keiner Verbindung zur KVB oder zur Stadt Köln.

@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.buffer/
+.DS_Store
+# Grafiken werden erzeugt und im Branch images veröffentlicht, nicht auf main
+docs/images/
+
+# Build, Umgebung, Editor
+dist/
+*.egg-info/
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+*.log
