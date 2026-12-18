@@ -1,6 +1,6 @@
 typ,id,haltestelle,beginn,beginn_nach,ende,ende_nach,dauer_h
 aufzug,011-04,Dom/Hbf,2026-12-17T21:20Z,,,,
-aufzug,034-04,Neumarkt,2026-12-17T21:20Z,,,,
+aufzug,034-04,Neumarkt,2026-12-17T21:20Z,,2026-12-18T06:22Z,2026-12-18T06:07Z,9.03
 fahrtreppe,001-51,Hansaring,2026-12-17T21:20Z,,,,
 fahrtreppe,001-52,Hansaring,2026-12-17T21:20Z,,,,
 fahrtreppe,002-52,Ebertplatz,2026-12-17T21:20Z,,,,
