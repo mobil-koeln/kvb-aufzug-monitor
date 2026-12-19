@@ -1,7 +1,7 @@
 # KVB-Aufzug-Monitor · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-19.%20Dezember%202026%2C%2011%3A37%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 19. Dezember 2026, 11:37 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-1%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 1 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-65%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 65 von 264"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-19.%20Dezember%202026%2C%2011%3A52%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 19. Dezember 2026, 11:52 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-1%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 1 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-65%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 65 von 264"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
@@ -22,7 +22,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/ae24967bcdc665ddc81ce724b1d84a0f4c7903a6/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0956966b898ecdfae4f23c96683d7c383c93c952/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
 </p>
 
@@ -41,8 +41,8 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Beendete Störungen an Fahrtreppen seit Beginn | 11 |
 | … typische Dauer (Median) | 5 Std. |
 | Haltestellen mit Aufzug oder Fahrtreppe | 42 |
-| Abrufe seit Beginn (17. Dezember 2026) | 163 |
-| … davon brauchbar | 144 |
+| Abrufe seit Beginn (17. Dezember 2026) | 164 |
+| … davon brauchbar | 145 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -50,7 +50,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Was ist gerade gestört?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/ae24967bcdc665ddc81ce724b1d84a0f4c7903a6/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0956966b898ecdfae4f23c96683d7c383c93c952/docs/images/karte.svg" width="800"
        alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
 </p>
 
@@ -59,7 +59,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 <!-- generated:aufzug-gestoert -->
 | Haltestelle | Aufzug | gestört seit | Dauer bisher |
 | :--- | :--- | :--- | ---: |
-| Dom/Hbf | `011-04` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
+| Dom/Hbf | `011-04` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
 <!-- /generated:aufzug-gestoert -->
 
 ### Fahrtreppen
@@ -70,71 +70,71 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 <!-- generated:fahrtreppe-gestoert -->
 | Haltestelle | Fahrtreppe | gestört seit | Dauer bisher |
 | :--- | :--- | :--- | ---: |
-| Amsterdamer Str./Gürtel | `051-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Appellhofplatz | `021-57` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bensberg | `100-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-55` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-56` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-57` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-58` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-59` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Bf Deutz/Messe | `083-63` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-61` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-62` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-65` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Breslauer Platz/Hbf | `012-67` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Chlodwigplatz | `018-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Chlodwigplatz | `018-55` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Chlodwigplatz | `018-57` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Christophstr./Mediapark | `143-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Christophstr./Mediapark | `143-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Dom/Hbf | `011-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Dom/Hbf | `011-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Dom/Hbf | `011-57` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Ebertplatz | `002-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Escher Str. | `054-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Florastr. | `006-56` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Friesenplatz | `142-56` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Friesenplatz | `142-60` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Fuldaer Str. | `095-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Hans-Böckler-Platz/Bf West | `159-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Hans-Böckler-Platz/Bf West | `159-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Hansaring | `001-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Hansaring | `001-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Heumarkt | `081-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Kalk Kapelle | `092-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Kalk Kapelle | `092-55` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Kalk Post | `091-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Kalk Post | `091-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Kartäuserhof | `017-62` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Lohsestr. | `005-56` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Mülheim Wiener Platz | `060-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Mülheim Wiener Platz | `060-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Neumarkt | `034-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Neusser Str./Gürtel | `007-55` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Piusstr. | `158-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Piusstr. | `158-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Poststr. | `033-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Rochusplatz | `154-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Rudolfplatz | `141-51` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Rudolfplatz | `141-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Rudolfplatz | `141-60` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Severinstr. | `016-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Severinstr. | `016-53` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Severinstr. | `016-62` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Venloer Str./Gürtel | `156-54` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Venloer Str./Gürtel | `156-57` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
-| Vingst | `093-52` | vor Do 17.12., 22:20 Uhr | mindestens 37 Std. |
+| Amsterdamer Str./Gürtel | `051-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Appellhofplatz | `021-57` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bensberg | `100-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-55` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-56` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-57` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-58` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-59` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Bf Deutz/Messe | `083-63` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-61` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-62` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-65` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Breslauer Platz/Hbf | `012-67` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Chlodwigplatz | `018-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Chlodwigplatz | `018-55` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Chlodwigplatz | `018-57` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Christophstr./Mediapark | `143-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Christophstr./Mediapark | `143-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Dom/Hbf | `011-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Dom/Hbf | `011-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Dom/Hbf | `011-57` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Ebertplatz | `002-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Escher Str. | `054-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Florastr. | `006-56` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Friesenplatz | `142-56` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Friesenplatz | `142-60` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Fuldaer Str. | `095-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Hans-Böckler-Platz/Bf West | `159-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Hans-Böckler-Platz/Bf West | `159-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Hansaring | `001-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Hansaring | `001-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Heumarkt | `081-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Kalk Kapelle | `092-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Kalk Kapelle | `092-55` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Kalk Post | `091-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Kalk Post | `091-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Kartäuserhof | `017-62` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Lohsestr. | `005-56` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Mülheim Wiener Platz | `060-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Mülheim Wiener Platz | `060-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Neumarkt | `034-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Neusser Str./Gürtel | `007-55` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Piusstr. | `158-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Piusstr. | `158-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Poststr. | `033-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Rochusplatz | `154-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Rudolfplatz | `141-51` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Rudolfplatz | `141-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Rudolfplatz | `141-60` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Severinstr. | `016-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Severinstr. | `016-53` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Severinstr. | `016-62` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Venloer Str./Gürtel | `156-54` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Venloer Str./Gürtel | `156-57` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
+| Vingst | `093-52` | vor Do 17.12., 22:20 Uhr | mindestens 38 Std. |
 | Rudolfplatz | `141-58` | Fr 18.12., 02:52 Uhr | 33 Std. |
 | Heumarkt | `081-54` | Sa 19.12., 00:07 Uhr | 12 Std. |
 | Appellhofplatz | `022-52` | Sa 19.12., 06:07 Uhr | 6 Std. |
 | Friesenplatz | `142-55` | Sa 19.12., 08:52 Uhr | 3 Std. |
-| Ebertplatz | `002-62` | Sa 19.12., 10:22 Uhr | 1 Std. |
-| Appellhofplatz | `021-55` | Sa 19.12., 11:22 Uhr | 15 Min. |
+| Ebertplatz | `002-62` | Sa 19.12., 10:22 Uhr | 2 Std. |
+| Appellhofplatz | `021-55` | Sa 19.12., 11:22 Uhr | 30 Min. |
 <!-- /generated:fahrtreppe-gestoert -->
 
 </details>
@@ -142,7 +142,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie lange dauert es?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/ae24967bcdc665ddc81ce724b1d84a0f4c7903a6/docs/images/dauer.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0956966b898ecdfae4f23c96683d7c383c93c952/docs/images/dauer.svg" width="800"
        alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
 </p>
 
@@ -174,7 +174,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie zuverlässig sind die Haltestellen?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/ae24967bcdc665ddc81ce724b1d84a0f4c7903a6/docs/images/verfuegbarkeit.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0956966b898ecdfae4f23c96683d7c383c93c952/docs/images/verfuegbarkeit.svg" width="800"
        alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
 </p>
 
@@ -209,14 +209,14 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Mülheim Wiener Platz | 2 | 100,0 % | 7 | 71,4 % |
 | Venloer Str./Gürtel | 1 | 100,0 % | 10 | 79,0 % |
 | Lohsestr. | – | – | 6 | 83,3 % |
-| Florastr. | 2 | 100,0 % | 8 | 79,2 % |
+| Florastr. | 2 | 100,0 % | 8 | 79,3 % |
 | Neusser Str./Gürtel | 2 | 87,3 % | 6 | 83,3 % |
 | Kartäuserhof | 1 | 100,0 % | 6 | 83,3 % |
 | Rochusplatz | 1 | 100,0 % | 7 | 85,7 % |
-| Appellhofplatz | 2 | 100,0 % | 8 | 85,6 % |
-| Ebertplatz | 2 | 100,0 % | 8 | 87,1 % |
-| Neumarkt | 4 | 93,9 % | 10 | 90,0 % |
-| Friesenplatz | – | – | 24 | 91,4 % |
+| Appellhofplatz | 2 | 100,0 % | 8 | 85,4 % |
+| Ebertplatz | 2 | 100,0 % | 8 | 87,0 % |
+| Neumarkt | 4 | 94,0 % | 10 | 90,0 % |
+| Friesenplatz | – | – | 24 | 91,3 % |
 | Heumarkt | 2 | 100,0 % | 19 | 93,1 % |
 | Körnerstr. | 1 | 100,0 % | 4 | 95,3 % |
 | Akazienweg | 1 | 100,0 % | 4 | 100,0 % |
@@ -237,7 +237,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/ae24967bcdc665ddc81ce724b1d84a0f4c7903a6/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0956966b898ecdfae4f23c96683d7c383c93c952/docs/images/verlauf.svg" width="800"
        alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
 </p>
 
@@ -247,7 +247,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verlauf -->
 | Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
 | :--- | ---: | ---: | ---: |
-| Sa 19.12. | 2,8 % | 24,5 % | 43 |
+| Sa 19.12. | 2,8 % | 24,5 % | 44 |
 | Fr 18.12. | 2,0 % | 23,0 % | 88 |
 | Do 17.12. | 3,1 % | 22,3 % | 13 |
 <!-- /generated:verlauf -->
