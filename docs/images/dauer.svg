@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Längste laufende Störungen: Aufzüge Dom/Hbf (011-04) mindestens 38 Std.; Fahrtreppen Amsterdamer Str./Gürtel (051-52) mindestens 38 Std., Appellhofplatz (021-57) mindestens 38 Std., Bensberg (100-51) mindestens 38 Std., Bf Deutz/Messe (083-53) mindestens 38 Std., Bf Deutz/Messe (083-55) mindestens 38 Std., Bf Deutz/Messe (083-56) mindestens 38 Std., Bf Deutz/Messe (083-57) mindestens 38 Std., Bf Deutz/Messe (083-58) mindestens 38 Std.">
+<rect x="0.5" y="0.5" width="799" height="499" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">WIE LANGE DAUERT ES</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 19. DEZ 2026 · 12:22 UHR</text>
+<text x="24.0" y="82.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">AUFZÜGE</text>
+<text x="24.0" y="114.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">typisch 10 Std.</text>
+<text x="776.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">Median aus 1 beendeten Störungen</text>
+<text x="24.0" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Dom/Hbf (011-04)</text>
+<rect x="290" y="143" width="390.0" height="14" rx="3" fill="#E2001A"/>
+<text x="688.0" y="154.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<line x1="24" x2="776" y1="176" y2="176" stroke="#2A3038"/>
+<text x="24.0" y="204.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">FAHRTREPPEN</text>
+<text x="24.0" y="236.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">typisch 5 Std.</text>
+<text x="776.0" y="234.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">Median aus 12 beendeten Störungen</text>
+<text x="24.0" y="276.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Amsterdamer Str./Gürtel (051-52)</text>
+<rect x="290" y="265" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="276.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="300.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Appellhofplatz (021-57)</text>
+<rect x="290" y="289" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="300.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="324.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bensberg (100-51)</text>
+<rect x="290" y="313" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="324.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="348.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bf Deutz/Messe (083-53)</text>
+<rect x="290" y="337" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="348.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="372.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bf Deutz/Messe (083-55)</text>
+<rect x="290" y="361" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="372.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="396.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bf Deutz/Messe (083-56)</text>
+<rect x="290" y="385" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="396.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="420.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bf Deutz/Messe (083-57)</text>
+<rect x="290" y="409" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="420.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="444.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Bf Deutz/Messe (083-58)</text>
+<rect x="290" y="433" width="390.0" height="14" rx="3" fill="#B3172B"/>
+<text x="688.0" y="444.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 38 Std.</text>
+<text x="24.0" y="484.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6E7681" text-anchor="start" letter-spacing="0.0">≥ heißt: lief schon, als die Aufzeichnung begann. Der wahre Beginn liegt davor.</text>
+</svg>
