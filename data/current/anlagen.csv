@@ -6,7 +6,7 @@ aufzug,002-02,35,Ebertplatz,50.95078,6.95906,1,ok,2026-12-17T21:20Z
 aufzug,006-01,304,Florastr.,50.96433,6.95383,1,ok,2026-12-17T21:20Z
 aufzug,006-02,304,Florastr.,50.96454,6.95362,1,ok,2026-12-17T21:20Z
 aufzug,007-01,303,Neusser Str./Gürtel,50.97241,6.95126,1,ok,2026-12-17T21:20Z
-aufzug,007-02,303,Neusser Str./Gürtel,50.97226,6.95151,1,defekt,2026-12-17T21:20Z
+aufzug,007-02,303,Neusser Str./Gürtel,50.97226,6.95151,1,ok,2026-12-17T21:20Z
 aufzug,011-01,752,Dom/Hbf,50.94178,6.95781,1,ok,2026-12-17T21:20Z
 aufzug,011-02,752,Dom/Hbf,50.94194,6.95774,1,ok,2026-12-17T21:20Z
 aufzug,011-03,752,Dom/Hbf,50.94185,6.95765,1,ok,2026-12-17T21:20Z
@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -87,10 +87,10 @@ fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,defekt,2026-12-17T21:20Z
-fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-58,304,Florastr.,50.96384,6.95375,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-51,303,Neusser Str./Gürtel,50.97219,6.95128,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-52,303,Neusser Str./Gürtel,50.97225,6.95121,1,ok,2026-12-17T21:20Z
@@ -303,7 +303,7 @@ fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,defekt,2026-12-17T21:20Z
+fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
