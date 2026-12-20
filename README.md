@@ -1,7 +1,7 @@
 # KVB-Aufzug-Monitor · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-20.%20Dezember%202026%2C%2017%3A52%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 20. Dezember 2026, 17:52 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-2%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 2 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-62%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 62 von 264"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-20.%20Dezember%202026%2C%2018%3A07%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 20. Dezember 2026, 18:07 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-2%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 2 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-61%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 61 von 264"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
@@ -22,7 +22,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/a413bb92e68b9e2c9687b8593c257c0452a6392b/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/517cfe49a281fc2710aa1edac2f8817ae78b1dda/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
 </p>
 
@@ -36,13 +36,13 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Aufzüge verfügbar, Ø der letzten 30 Tage | 98,0 % |
 | Beendete Störungen an Aufzügen seit Beginn | 3 |
 | … typische Dauer (Median) | 6 Std. |
-| Fahrtreppen gestört | 62 von 264 |
+| Fahrtreppen gestört | 61 von 264 |
 | Fahrtreppen verfügbar, Ø der letzten 30 Tage | 76,4 % |
-| Beendete Störungen an Fahrtreppen seit Beginn | 30 |
+| Beendete Störungen an Fahrtreppen seit Beginn | 32 |
 | … typische Dauer (Median) | 4 Std. |
 | Haltestellen mit Aufzug oder Fahrtreppe | 42 |
-| Abrufe seit Beginn (17. Dezember 2026) | 291 |
-| … davon brauchbar | 254 |
+| Abrufe seit Beginn (17. Dezember 2026) | 292 |
+| … davon brauchbar | 255 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -50,7 +50,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Was ist gerade gestört?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/a413bb92e68b9e2c9687b8593c257c0452a6392b/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/517cfe49a281fc2710aa1edac2f8817ae78b1dda/docs/images/karte.svg" width="800"
        alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
 </p>
 
@@ -60,7 +60,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Haltestelle | Aufzug | gestört seit | Dauer bisher |
 | :--- | :--- | :--- | ---: |
 | Dom/Hbf | `011-04` | vor Do 17.12., 22:20 Uhr | mindestens 3 Tage |
-| Breslauer Platz/Hbf | `012-02` | So 20.12., 17:52 Uhr | 0 Min. |
+| Breslauer Platz/Hbf | `012-02` | So 20.12., 17:52 Uhr | 15 Min. |
 <!-- /generated:aufzug-gestoert -->
 
 ### Fahrtreppen
@@ -131,8 +131,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Rudolfplatz | `141-58` | Fr 18.12., 02:52 Uhr | 3 Tage |
 | Friesenplatz | `142-55` | Sa 19.12., 08:52 Uhr | 33 Std. |
 | Florastr. | `006-54` | So 20.12., 14:07 Uhr | 4 Std. |
-| Breslauer Platz/Hbf | `012-64` | So 20.12., 16:37 Uhr | 1 Std. |
-| Friesenplatz | `142-53` | So 20.12., 16:37 Uhr | 1 Std. |
+| Heumarkt | `081-54` | So 20.12., 18:07 Uhr | 0 Min. |
 <!-- /generated:fahrtreppe-gestoert -->
 
 </details>
@@ -140,7 +139,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie lange dauert es?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/a413bb92e68b9e2c9687b8593c257c0452a6392b/docs/images/dauer.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/517cfe49a281fc2710aa1edac2f8817ae78b1dda/docs/images/dauer.svg" width="800"
        alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
 </p>
 
@@ -152,6 +151,8 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 <!-- generated:beendet -->
 | Anlage | Haltestelle | Kennung | wieder in Betrieb | Dauer |
 | :--- | :--- | :--- | :--- | ---: |
+| Fahrtreppe | Breslauer Platz/Hbf | `012-64` | So 20.12., 18:07 Uhr | 2 Std. |
+| Fahrtreppe | Friesenplatz | `142-53` | So 20.12., 18:07 Uhr | 2 Std. |
 | Fahrtreppe | Hans-Böckler-Platz/Bf West | `159-54` | So 20.12., 15:37 Uhr | 2 Std. |
 | Aufzug | Neumarkt | `034-02` | So 20.12., 13:52 Uhr | 2 Std. |
 | Fahrtreppe | Kalk Post | `091-51` | So 20.12., 11:22 Uhr | 5 Std. |
@@ -170,8 +171,6 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Fahrtreppe | Appellhofplatz | `022-52` | Sa 19.12., 14:22 Uhr | 8 Std. |
 | Fahrtreppe | Appellhofplatz | `021-55` | Sa 19.12., 14:22 Uhr | 3 Std. |
 | Fahrtreppe | Florastr. | `006-54` | Sa 19.12., 14:22 Uhr | 2 Std. |
-| Fahrtreppe | Heumarkt | `081-54` | Sa 19.12., 14:22 Uhr | 14 Std. |
-| Fahrtreppe | Ebertplatz | `002-62` | Sa 19.12., 12:07 Uhr | 2 Std. |
 <!-- /generated:beendet -->
 
 </details>
@@ -179,7 +178,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie zuverlässig sind die Haltestellen?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/a413bb92e68b9e2c9687b8593c257c0452a6392b/docs/images/verfuegbarkeit.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/517cfe49a281fc2710aa1edac2f8817ae78b1dda/docs/images/verfuegbarkeit.svg" width="800"
        alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
 </p>
 
@@ -193,7 +192,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verfuegbarkeit -->
 | Haltestelle | Aufzüge | verfügbar | Fahrtreppen | verfügbar |
 | :--- | ---: | ---: | ---: | ---: |
-| Breslauer Platz/Hbf | 2 | 100,0 % | 12 | 41,5 % |
+| Breslauer Platz/Hbf | 2 | 99,8 % | 12 | 41,5 % |
 | Escher Str. | – | – | 2 | 50,0 % |
 | Fuldaer Str. | – | – | 2 | 50,0 % |
 | Bf Deutz/Messe | 3 | 100,0 % | 14 | 50,9 % |
@@ -204,7 +203,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Hansaring | 2 | 100,0 % | 4 | 50,0 % |
 | Bensberg | 1 | 100,0 % | 2 | 50,0 % |
 | Poststr. | 2 | 100,0 % | 1 | 0,0 % |
-| Kalk Post | 2 | 100,0 % | 5 | 58,4 % |
+| Kalk Post | 2 | 100,0 % | 5 | 58,5 % |
 | Severinstr. | 4 | 100,0 % | 7 | 57,1 % |
 | Chlodwigplatz | 1 | 100,0 % | 11 | 72,0 % |
 | Kalk Kapelle | 2 | 100,0 % | 6 | 66,4 % |
@@ -242,7 +241,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/a413bb92e68b9e2c9687b8593c257c0452a6392b/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/517cfe49a281fc2710aa1edac2f8817ae78b1dda/docs/images/verlauf.svg" width="800"
        alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
 </p>
 
@@ -252,7 +251,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verlauf -->
 | Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
 | :--- | ---: | ---: | ---: |
-| So 20.12. | 1,7 % | 23,5 % | 65 |
+| So 20.12. | 1,7 % | 23,5 % | 66 |
 | Sa 19.12. | 2,1 % | 24,3 % | 88 |
 | Fr 18.12. | 2,0 % | 23,0 % | 88 |
 | Do 17.12. | 3,1 % | 22,3 % | 13 |

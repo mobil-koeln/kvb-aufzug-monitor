@@ -114,7 +114,7 @@ fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-61,9,Breslauer Platz/Hbf,50.94407,6.95932,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-62,9,Breslauer Platz/Hbf,50.94405,6.9593,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,defekt,2026-12-17T21:20Z
@@ -211,7 +211,7 @@ fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
 fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,ok,2026-12-17T21:20Z
-fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,defekt,2026-12-17T21:20Z
 fahrtreppe,081-55,1,Heumarkt,50.93598,6.96021,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-52,802,Bf Deutz/Messe,50.93974,6.97855,1,ok,2026-12-17T21:20Z
@@ -260,7 +260,7 @@ fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-60,27,Rudolfplatz,50.93621,6.93929,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-52,30,Friesenplatz,50.94037,6.9398,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-54,30,Friesenplatz,50.94028,6.94008,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-56,30,Friesenplatz,50.94073,6.94022,1,defekt,2026-12-17T21:20Z
