@@ -73,9 +73,9 @@ fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,defekt,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -85,7 +85,7 @@ fahrtreppe,005-54,305,Lohsestr.,50.9577,6.95535,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
@@ -293,7 +293,7 @@ fahrtreppe,153-54,264,Akazienweg,50.96051,6.8943,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
-fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,defekt,2026-12-17T21:20Z
+fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-56,262,Rochusplatz,50.95723,6.90181,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-57,262,Rochusplatz,50.95709,6.90169,1,ok,2026-12-17T21:20Z
