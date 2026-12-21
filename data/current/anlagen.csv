@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -105,7 +105,7 @@ fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
-fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,defekt,2026-12-17T21:20Z
@@ -174,7 +174,7 @@ fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
 fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
-fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,defekt,2026-12-17T21:20Z
+fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-53,7,Appellhofplatz,50.94121,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-54,7,Appellhofplatz,50.94114,6.95087,1,ok,2026-12-17T21:20Z
 fahrtreppe,033-51,3,Poststr.,50.93124,6.95019,1,defekt,2026-12-17T21:20Z
@@ -291,7 +291,7 @@ fahrtreppe,153-52,264,Akazienweg,50.96064,6.89382,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-53,264,Akazienweg,50.9605,6.89429,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-54,264,Akazienweg,50.96051,6.8943,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
-fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,defekt,2026-12-17T21:20Z
+fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
