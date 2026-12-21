@@ -41,7 +41,7 @@ aufzug,061-02,572,Bf Mülheim,50.95722,7.01206,1,ok,2026-12-17T21:20Z
 aufzug,072-01,317,Amsterdamer Str./Gürtel,50.97091,6.9691,1,ok,2026-12-17T21:20Z
 aufzug,072-02,317,Amsterdamer Str./Gürtel,50.9708,6.9691,1,ok,2026-12-17T21:20Z
 aufzug,076-01,314,Boltensternstr.,50.96264,6.98171,1,ok,2026-12-17T21:20Z
-aufzug,076-02,314,Boltensternstr.,50.96273,6.98162,1,defekt,2026-12-17T21:20Z
+aufzug,076-02,314,Boltensternstr.,50.96273,6.98162,1,ok,2026-12-17T21:20Z
 aufzug,083-01,802,Bf Deutz/Messe,50.9397,6.97857,1,ok,2026-12-17T21:20Z
 aufzug,083-02,802,Bf Deutz/Messe,50.93955,6.97854,1,ok,2026-12-17T21:20Z
 aufzug,083-03,802,Bf Deutz/Messe,50.9394,6.97887,1,ok,2026-12-17T21:20Z
@@ -147,7 +147,7 @@ fahrtreppe,016-64,11,Severinstr.,50.92963,6.95707,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-51,894,Kartäuserhof,50.92466,6.95852,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-52,894,Kartäuserhof,50.92466,6.9585,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-61,894,Kartäuserhof,50.92514,6.95839,1,ok,2026-12-17T21:20Z
-fahrtreppe,017-62,894,Kartäuserhof,50.92513,6.95837,1,defekt,2026-12-17T21:20Z
+fahrtreppe,017-62,894,Kartäuserhof,50.92513,6.95837,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-63,894,Kartäuserhof,50.92476,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-64,894,Kartäuserhof,50.92477,6.9585,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-51,18,Chlodwigplatz,50.92175,6.95933,1,ok,2026-12-17T21:20Z
@@ -168,7 +168,7 @@ fahrtreppe,019-54,20,Bonner Wall,50.91649,6.96087,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-61,20,Bonner Wall,50.9163,6.96114,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-62,20,Bonner Wall,50.91595,6.96124,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-63,20,Bonner Wall,50.91592,6.96098,1,ok,2026-12-17T21:20Z
-fahrtreppe,019-64,20,Bonner Wall,50.91627,6.96088,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-64,20,Bonner Wall,50.91627,6.96088,1,defekt,2026-12-17T21:20Z
 fahrtreppe,021-55,7,Appellhofplatz,50.94011,6.95055,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
@@ -196,7 +196,7 @@ fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T2
 fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
-fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
+fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,defekt,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-52,570,Mülheim Wiener Platz,50.9618,7.00446,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-53,570,Mülheim Wiener Platz,50.96154,7.0052,1,defekt,2026-12-17T21:20Z
@@ -282,7 +282,7 @@ fahrtreppe,142-71,30,Friesenplatz,50.94026,6.93973,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-72,30,Friesenplatz,50.94026,6.93975,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-73,30,Friesenplatz,50.94077,6.94018,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-74,30,Friesenplatz,50.94077,6.9402,1,ok,2026-12-17T21:20Z
-fahrtreppe,143-51,32,Christophstr./Mediapark,50.94461,6.94258,1,ok,2026-12-17T21:20Z
+fahrtreppe,143-51,32,Christophstr./Mediapark,50.94461,6.94258,1,defekt,2026-12-17T21:20Z
 fahrtreppe,143-52,32,Christophstr./Mediapark,50.9446,6.9426,1,ok,2026-12-17T21:20Z
 fahrtreppe,143-53,32,Christophstr./Mediapark,50.94474,6.94227,1,defekt,2026-12-17T21:20Z
 fahrtreppe,143-54,32,Christophstr./Mediapark,50.94475,6.94225,1,defekt,2026-12-17T21:20Z
