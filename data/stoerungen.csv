@@ -5,10 +5,10 @@ fahrtreppe,001-51,Hansaring,2026-12-17T21:20Z,,,,
 fahrtreppe,001-52,Hansaring,2026-12-17T21:20Z,,,,
 fahrtreppe,002-52,Ebertplatz,2026-12-17T21:20Z,,,,
 fahrtreppe,005-56,Lohsestr.,2026-12-17T21:20Z,,,,
-fahrtreppe,006-56,Florastr.,2026-12-17T21:20Z,,,,
-fahrtreppe,007-55,Neusser Str./Gürtel,2026-12-17T21:20Z,,,,
+fahrtreppe,006-56,Florastr.,2026-12-17T21:20Z,,2026-12-21T14:07Z,2026-12-21T13:52Z,88.78
+fahrtreppe,007-55,Neusser Str./Gürtel,2026-12-17T21:20Z,,2026-12-21T14:07Z,2026-12-21T13:52Z,88.78
 fahrtreppe,011-51,Dom/Hbf,2026-12-17T21:20Z,,,,
-fahrtreppe,011-53,Dom/Hbf,2026-12-17T21:20Z,,,,
+fahrtreppe,011-53,Dom/Hbf,2026-12-17T21:20Z,,2026-12-21T14:07Z,2026-12-21T13:52Z,88.78
 fahrtreppe,011-57,Dom/Hbf,2026-12-17T21:20Z,,,,
 fahrtreppe,012-51,Breslauer Platz/Hbf,2026-12-17T21:20Z,,,,
 fahrtreppe,012-53,Breslauer Platz/Hbf,2026-12-17T21:20Z,,,,
@@ -37,12 +37,12 @@ fahrtreppe,083-55,Bf Deutz/Messe,2026-12-17T21:20Z,,,,
 fahrtreppe,083-56,Bf Deutz/Messe,2026-12-17T21:20Z,,,,
 fahrtreppe,083-57,Bf Deutz/Messe,2026-12-17T21:20Z,,,,
 fahrtreppe,083-58,Bf Deutz/Messe,2026-12-17T21:20Z,,,,
-fahrtreppe,083-59,Bf Deutz/Messe,2026-12-17T21:20Z,,,,
+fahrtreppe,083-59,Bf Deutz/Messe,2026-12-17T21:20Z,,2026-12-21T14:07Z,2026-12-21T13:52Z,88.78
 fahrtreppe,083-63,Bf Deutz/Messe,2026-12-17T21:20Z,,2026-12-20T08:07Z,2026-12-20T07:52Z,58.78
 fahrtreppe,091-52,Kalk Post,2026-12-17T21:20Z,,,,
 fahrtreppe,091-54,Kalk Post,2026-12-17T21:20Z,,,,
 fahrtreppe,092-53,Kalk Kapelle,2026-12-17T21:20Z,,,,
-fahrtreppe,092-55,Kalk Kapelle,2026-12-17T21:20Z,,,,
+fahrtreppe,092-55,Kalk Kapelle,2026-12-17T21:20Z,,2026-12-21T14:07Z,2026-12-21T13:52Z,88.78
 fahrtreppe,093-52,Vingst,2026-12-17T21:20Z,,,,
 fahrtreppe,095-52,Fuldaer Str.,2026-12-17T21:20Z,,,,
 fahrtreppe,100-51,Bensberg,2026-12-17T21:20Z,,,,
@@ -113,3 +113,4 @@ fahrtreppe,019-64,Bonner Wall,2026-12-21T12:37Z,2026-12-21T12:07Z,2026-12-21T12:
 fahrtreppe,054-52,Escher Str.,2026-12-21T12:37Z,2026-12-21T12:07Z,,,
 fahrtreppe,143-51,Christophstr./Mediapark,2026-12-21T12:37Z,2026-12-21T12:07Z,,,
 fahrtreppe,083-61,Bf Deutz/Messe,2026-12-21T13:37Z,2026-12-21T13:22Z,,,
+fahrtreppe,083-62,Bf Deutz/Messe,2026-12-21T14:07Z,2026-12-21T13:52Z,,,

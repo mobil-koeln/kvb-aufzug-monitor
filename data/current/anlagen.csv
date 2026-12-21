@@ -89,18 +89,18 @@ fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-58,304,Florastr.,50.96384,6.95375,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-51,303,Neusser Str./Gürtel,50.97219,6.95128,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-52,303,Neusser Str./Gürtel,50.97225,6.95121,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-53,303,Neusser Str./Gürtel,50.9723,6.95166,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-54,303,Neusser Str./Gürtel,50.97236,6.95111,1,ok,2026-12-17T21:20Z
-fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,defekt,2026-12-17T21:20Z
+fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
-fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
@@ -221,10 +221,10 @@ fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-56,802,Bf Deutz/Messe,50.93936,6.97859,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-57,802,Bf Deutz/Messe,50.93938,6.97855,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-58,802,Bf Deutz/Messe,50.93951,6.97847,1,defekt,2026-12-17T21:20Z
-fahrtreppe,083-59,802,Bf Deutz/Messe,50.93953,6.97847,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-59,802,Bf Deutz/Messe,50.93953,6.97847,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-60,802,Bf Deutz/Messe,50.93958,6.97733,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-61,802,Bf Deutz/Messe,50.9398,6.97735,1,defekt,2026-12-17T21:20Z
-fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
@@ -240,7 +240,7 @@ fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-54,513,Kalk Kapelle,50.9391,7.00859,1,ok,2026-12-17T21:20Z
-fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,defekt,2026-12-17T21:20Z
+fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-56,513,Kalk Kapelle,50.93896,7.00833,1,ok,2026-12-17T21:20Z
 fahrtreppe,093-51,521,Vingst,50.9327,7.0214,1,ok,2026-12-17T21:20Z
 fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
