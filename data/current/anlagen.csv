@@ -69,7 +69,7 @@ fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
 fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
@@ -174,7 +174,7 @@ fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
 fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
-fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,defekt,2026-12-17T21:20Z
 fahrtreppe,022-53,7,Appellhofplatz,50.94121,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-54,7,Appellhofplatz,50.94114,6.95087,1,ok,2026-12-17T21:20Z
 fahrtreppe,033-51,3,Poststr.,50.93124,6.95019,1,defekt,2026-12-17T21:20Z
@@ -255,7 +255,7 @@ fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,defekt,2026-12-17T21:20Z
+fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-60,27,Rudolfplatz,50.93621,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
