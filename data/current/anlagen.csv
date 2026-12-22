@@ -12,7 +12,7 @@ aufzug,011-02,752,Dom/Hbf,50.94194,6.95774,1,ok,2026-12-17T21:20Z
 aufzug,011-03,752,Dom/Hbf,50.94185,6.95765,1,ok,2026-12-17T21:20Z
 aufzug,011-04,752,Dom/Hbf,50.94218,6.95844,1,defekt,2026-12-17T21:20Z
 aufzug,012-01,9,Breslauer Platz/Hbf,50.9443,6.95856,1,ok,2026-12-17T21:20Z
-aufzug,012-02,9,Breslauer Platz/Hbf,50.94437,6.95885,1,ok,2026-12-17T21:20Z
+aufzug,012-02,9,Breslauer Platz/Hbf,50.94437,6.95885,1,defekt,2026-12-17T21:20Z
 aufzug,013-01,6,Rathaus,50.93856,6.95967,1,ok,2026-12-17T21:20Z
 aufzug,014-01,1,Heumarkt,50.93507,6.9575,1,ok,2026-12-17T21:20Z
 aufzug,014-02,1,Heumarkt,50.93549,6.95796,1,ok,2026-12-17T21:20Z
@@ -162,7 +162,7 @@ fahrtreppe,018-62,18,Chlodwigplatz,50.92111,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-63,18,Chlodwigplatz,50.92112,6.95964,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-64,18,Chlodwigplatz,50.92152,6.95946,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-51,20,Bonner Wall,50.91643,6.96121,1,ok,2026-12-17T21:20Z
-fahrtreppe,019-52,20,Bonner Wall,50.91567,6.96135,1,defekt,2026-12-17T21:20Z
+fahrtreppe,019-52,20,Bonner Wall,50.91567,6.96135,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-53,20,Bonner Wall,50.91571,6.96103,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-54,20,Bonner Wall,50.91649,6.96087,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-61,20,Bonner Wall,50.9163,6.96114,1,ok,2026-12-17T21:20Z
