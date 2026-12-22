@@ -20,7 +20,7 @@ aufzug,016-01,11,Severinstr.,50.92896,6.95727,1,ok,2026-12-17T21:20Z
 aufzug,016-02,11,Severinstr.,50.92907,6.95706,1,ok,2026-12-17T21:20Z
 aufzug,016-03,11,Severinstr.,50.92919,6.957,1,ok,2026-12-17T21:20Z
 aufzug,016-04,11,Severinstr.,50.92938,6.95714,1,ok,2026-12-17T21:20Z
-aufzug,017-01,894,Kartäuserhof,50.92495,6.95843,1,defekt,2026-12-17T21:20Z
+aufzug,017-01,894,Kartäuserhof,50.92495,6.95843,1,ok,2026-12-17T21:20Z
 aufzug,018-01,18,Chlodwigplatz,50.92133,6.95955,1,ok,2026-12-17T21:20Z
 aufzug,019-01,20,Bonner Wall,50.9161,6.96094,1,ok,2026-12-17T21:20Z
 aufzug,019-02,20,Bonner Wall,50.91612,6.96118,1,ok,2026-12-17T21:20Z
@@ -217,7 +217,7 @@ fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-52,802,Bf Deutz/Messe,50.93974,6.97855,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-53,802,Bf Deutz/Messe,50.93935,6.97903,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-54,802,Bf Deutz/Messe,50.93931,6.97873,1,ok,2026-12-17T21:20Z
-fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-56,802,Bf Deutz/Messe,50.93936,6.97859,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-57,802,Bf Deutz/Messe,50.93938,6.97855,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-58,802,Bf Deutz/Messe,50.93951,6.97847,1,defekt,2026-12-17T21:20Z
