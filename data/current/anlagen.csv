@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -151,9 +151,9 @@ fahrtreppe,017-62,894,Kartäuserhof,50.92513,6.95837,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-63,894,Kartäuserhof,50.92476,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,017-64,894,Kartäuserhof,50.92477,6.9585,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-51,18,Chlodwigplatz,50.92175,6.95933,1,ok,2026-12-17T21:20Z
-fahrtreppe,018-52,18,Chlodwigplatz,50.92122,6.95993,1,defekt,2026-12-17T21:20Z
+fahrtreppe,018-52,18,Chlodwigplatz,50.92122,6.95993,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-53,18,Chlodwigplatz,50.92111,6.95998,1,ok,2026-12-17T21:20Z
-fahrtreppe,018-54,18,Chlodwigplatz,50.9208,6.95978,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-54,18,Chlodwigplatz,50.9208,6.95978,1,defekt,2026-12-17T21:20Z
 fahrtreppe,018-55,18,Chlodwigplatz,50.92092,6.95934,1,defekt,2026-12-17T21:20Z
 fahrtreppe,018-56,18,Chlodwigplatz,50.92121,6.95935,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-57,18,Chlodwigplatz,50.92175,6.95928,1,defekt,2026-12-17T21:20Z
