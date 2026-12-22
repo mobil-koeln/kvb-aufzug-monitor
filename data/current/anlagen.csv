@@ -82,7 +82,7 @@ fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-52,305,Lohsestr.,50.95856,6.95519,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-53,305,Lohsestr.,50.95774,6.95558,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-54,305,Lohsestr.,50.9577,6.95535,1,ok,2026-12-17T21:20Z
-fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,ok,2026-12-17T21:20Z
+fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,defekt,2026-12-17T21:20Z
 fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
@@ -117,7 +117,7 @@ fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,defekt,2026-12-17T21:20Z
 fahrtreppe,013-51,6,Rathaus,50.938,6.9598,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-52,6,Rathaus,50.938,6.95977,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
@@ -237,7 +237,7 @@ fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
-fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-54,513,Kalk Kapelle,50.9391,7.00859,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,ok,2026-12-17T21:20Z
@@ -252,7 +252,7 @@ fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,ok,2026-12-17T21:20Z
@@ -303,7 +303,7 @@ fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
