@@ -162,7 +162,7 @@ fahrtreppe,018-62,18,Chlodwigplatz,50.92111,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-63,18,Chlodwigplatz,50.92112,6.95964,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-64,18,Chlodwigplatz,50.92152,6.95946,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-51,20,Bonner Wall,50.91643,6.96121,1,ok,2026-12-17T21:20Z
-fahrtreppe,019-52,20,Bonner Wall,50.91567,6.96135,1,ok,2026-12-17T21:20Z
+fahrtreppe,019-52,20,Bonner Wall,50.91567,6.96135,1,defekt,2026-12-17T21:20Z
 fahrtreppe,019-53,20,Bonner Wall,50.91571,6.96103,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-54,20,Bonner Wall,50.91649,6.96087,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-61,20,Bonner Wall,50.9163,6.96114,1,ok,2026-12-17T21:20Z
@@ -194,7 +194,7 @@ fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12
 fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
-fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,defekt,2026-12-17T21:20Z
+fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21:20Z
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
