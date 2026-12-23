@@ -6,7 +6,7 @@ aufzug,002-02,35,Ebertplatz,50.95078,6.95906,1,ok,2026-12-17T21:20Z
 aufzug,006-01,304,Florastr.,50.96433,6.95383,1,ok,2026-12-17T21:20Z
 aufzug,006-02,304,Florastr.,50.96454,6.95362,1,ok,2026-12-17T21:20Z
 aufzug,007-01,303,Neusser Str./Gürtel,50.97241,6.95126,1,ok,2026-12-17T21:20Z
-aufzug,007-02,303,Neusser Str./Gürtel,50.97226,6.95151,1,defekt,2026-12-17T21:20Z
+aufzug,007-02,303,Neusser Str./Gürtel,50.97226,6.95151,1,ok,2026-12-17T21:20Z
 aufzug,011-01,752,Dom/Hbf,50.94178,6.95781,1,ok,2026-12-17T21:20Z
 aufzug,011-02,752,Dom/Hbf,50.94194,6.95774,1,ok,2026-12-17T21:20Z
 aufzug,011-03,752,Dom/Hbf,50.94185,6.95765,1,ok,2026-12-17T21:20Z
@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,defekt,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -217,7 +217,7 @@ fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-52,802,Bf Deutz/Messe,50.93974,6.97855,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-53,802,Bf Deutz/Messe,50.93935,6.97903,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-54,802,Bf Deutz/Messe,50.93931,6.97873,1,ok,2026-12-17T21:20Z
-fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,ok,2026-12-17T21:20Z
+fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-56,802,Bf Deutz/Messe,50.93936,6.97859,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-57,802,Bf Deutz/Messe,50.93938,6.97855,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-58,802,Bf Deutz/Messe,50.93951,6.97847,1,defekt,2026-12-17T21:20Z
@@ -247,7 +247,7 @@ fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
 fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
 fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,defekt,2026-12-17T21:20Z
 fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
-fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,defekt,2026-12-17T21:20Z
+fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
