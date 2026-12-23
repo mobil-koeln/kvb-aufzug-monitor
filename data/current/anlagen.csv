@@ -124,7 +124,7 @@ fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-62,6,Rathaus,50.93798,6.9597,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
-fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,defekt,2026-12-17T21:20Z
+fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-53,1,Heumarkt,50.93527,6.95647,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-61,1,Heumarkt,50.93551,6.95842,1,ok,2026-12-17T21:20Z
@@ -182,7 +182,7 @@ fahrtreppe,034-51,2,Neumarkt,50.93641,6.94862,1,defekt,2026-12-17T21:20Z
 fahrtreppe,034-52,2,Neumarkt,50.93646,6.94862,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
@@ -210,14 +210,14 @@ fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
-fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,defekt,2026-12-17T21:20Z
+fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-55,1,Heumarkt,50.93598,6.96021,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-52,802,Bf Deutz/Messe,50.93974,6.97855,1,ok,2026-12-17T21:20Z
-fahrtreppe,083-53,802,Bf Deutz/Messe,50.93935,6.97903,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-53,802,Bf Deutz/Messe,50.93935,6.97903,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-54,802,Bf Deutz/Messe,50.93931,6.97873,1,ok,2026-12-17T21:20Z
-fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,defekt,2026-12-17T21:20Z
+fahrtreppe,083-55,802,Bf Deutz/Messe,50.93932,6.9787,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-56,802,Bf Deutz/Messe,50.93936,6.97859,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-57,802,Bf Deutz/Messe,50.93938,6.97855,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-58,802,Bf Deutz/Messe,50.93951,6.97847,1,defekt,2026-12-17T21:20Z
@@ -228,7 +228,7 @@ fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
-fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,defekt,2026-12-17T21:20Z
+fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-51,512,Kalk Post,50.93741,6.99873,1,ok,2026-12-17T21:20Z
