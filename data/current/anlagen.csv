@@ -100,10 +100,10 @@ fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,ok,2026-12-17T21:2
 fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
-fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
-fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
@@ -117,7 +117,7 @@ fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-51,6,Rathaus,50.938,6.9598,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-52,6,Rathaus,50.938,6.95977,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
@@ -185,7 +185,7 @@ fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
 fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,ok,2026-12-17T21:20Z
