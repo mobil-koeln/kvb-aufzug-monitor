@@ -67,7 +67,7 @@ aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T2
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
-fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
+fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,defekt,2026-12-17T21:20Z
 fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
@@ -85,7 +85,7 @@ fahrtreppe,005-54,305,Lohsestr.,50.9577,6.95535,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
@@ -227,7 +227,7 @@ fahrtreppe,083-61,802,Bf Deutz/Messe,50.9398,6.97735,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
-fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
+fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,defekt,2026-12-17T21:20Z
 fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
@@ -247,7 +247,7 @@ fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
 fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
 fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,defekt,2026-12-17T21:20Z
 fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
-fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,ok,2026-12-17T21:20Z
+fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
@@ -283,7 +283,7 @@ fahrtreppe,142-72,30,Friesenplatz,50.94026,6.93975,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-73,30,Friesenplatz,50.94077,6.94018,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-74,30,Friesenplatz,50.94077,6.9402,1,ok,2026-12-17T21:20Z
 fahrtreppe,143-51,32,Christophstr./Mediapark,50.94461,6.94258,1,ok,2026-12-17T21:20Z
-fahrtreppe,143-52,32,Christophstr./Mediapark,50.9446,6.9426,1,defekt,2026-12-17T21:20Z
+fahrtreppe,143-52,32,Christophstr./Mediapark,50.9446,6.9426,1,ok,2026-12-17T21:20Z
 fahrtreppe,143-53,32,Christophstr./Mediapark,50.94474,6.94227,1,defekt,2026-12-17T21:20Z
 fahrtreppe,143-54,32,Christophstr./Mediapark,50.94475,6.94225,1,defekt,2026-12-17T21:20Z
 fahrtreppe,153-51,264,Akazienweg,50.96077,6.89398,1,ok,2026-12-17T21:20Z
@@ -321,7 +321,7 @@ fahrtreppe,158-51,236,Piusstr.,50.94614,6.92567,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-52,236,Piusstr.,50.94583,6.92613,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-53,236,Piusstr.,50.94592,6.92602,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-54,236,Piusstr.,50.94593,6.92603,1,ok,2026-12-17T21:20Z
-fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,defekt,2026-12-17T21:20Z
+fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,ok,2026-12-17T21:20Z
 fahrtreppe,159-52,867,Hans-Böckler-Platz/Bf West,50.94367,6.93296,1,defekt,2026-12-17T21:20Z
 fahrtreppe,159-53,867,Hans-Böckler-Platz/Bf West,50.94361,6.93302,1,ok,2026-12-17T21:20Z
 fahrtreppe,159-54,867,Hans-Böckler-Platz/Bf West,50.94358,6.933,1,ok,2026-12-17T21:20Z
