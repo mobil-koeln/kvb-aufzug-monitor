@@ -67,7 +67,7 @@ aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T2
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
-fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,defekt,2026-12-17T21:20Z
+fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
@@ -227,7 +227,7 @@ fahrtreppe,083-61,802,Bf Deutz/Messe,50.9398,6.97735,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
-fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,defekt,2026-12-17T21:20Z
+fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
@@ -245,7 +245,7 @@ fahrtreppe,092-56,513,Kalk Kapelle,50.93896,7.00833,1,ok,2026-12-17T21:20Z
 fahrtreppe,093-51,521,Vingst,50.9327,7.0214,1,ok,2026-12-17T21:20Z
 fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
 fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
-fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,defekt,2026-12-17T21:20Z
+fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,ok,2026-12-17T21:20Z
 fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
 fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
@@ -260,14 +260,14 @@ fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-60,27,Rudolfplatz,50.93621,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-52,30,Friesenplatz,50.94037,6.9398,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-54,30,Friesenplatz,50.94028,6.94008,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-56,30,Friesenplatz,50.94073,6.94022,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-57,30,Friesenplatz,50.94079,6.9399,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-58,30,Friesenplatz,50.94079,6.93986,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-59,30,Friesenplatz,50.94063,6.94,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-60,30,Friesenplatz,50.9406,6.93999,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-60,30,Friesenplatz,50.9406,6.93999,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-61,30,Friesenplatz,50.94043,6.93994,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-62,30,Friesenplatz,50.9404,6.93992,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-63,30,Friesenplatz,50.94035,6.94015,1,ok,2026-12-17T21:20Z
@@ -308,7 +308,7 @@ fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:2
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
