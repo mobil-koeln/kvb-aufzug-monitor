@@ -100,7 +100,7 @@ fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,ok,2026-12-17T21:2
 fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
-fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
@@ -109,7 +109,7 @@ fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-61,9,Breslauer Platz/Hbf,50.94407,6.95932,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-62,9,Breslauer Platz/Hbf,50.94405,6.9593,1,defekt,2026-12-17T21:20Z
@@ -233,7 +233,7 @@ fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-1
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-51,512,Kalk Post,50.93741,6.99873,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-52,512,Kalk Post,50.93766,6.99879,1,defekt,2026-12-17T21:20Z
-fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
@@ -247,7 +247,7 @@ fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
 fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
 fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,ok,2026-12-17T21:20Z
 fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
-fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,defekt,2026-12-17T21:20Z
+fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
