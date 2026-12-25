@@ -87,7 +87,7 @@ fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
@@ -182,12 +182,12 @@ fahrtreppe,034-51,2,Neumarkt,50.93641,6.94862,1,defekt,2026-12-17T21:20Z
 fahrtreppe,034-52,2,Neumarkt,50.93646,6.94862,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
 fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,ok,2026-12-17T21:20Z
 fahrtreppe,051-51,317,Amsterdamer Str./Gürtel,50.9708,6.96879,1,ok,2026-12-17T21:20Z
 fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12-17T21:20Z
