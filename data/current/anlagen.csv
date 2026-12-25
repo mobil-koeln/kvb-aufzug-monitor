@@ -185,7 +185,7 @@ fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,defekt,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
 fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,ok,2026-12-17T21:20Z
@@ -308,7 +308,7 @@ fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:2
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
@@ -321,7 +321,7 @@ fahrtreppe,158-51,236,Piusstr.,50.94614,6.92567,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-52,236,Piusstr.,50.94583,6.92613,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-53,236,Piusstr.,50.94592,6.92602,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-54,236,Piusstr.,50.94593,6.92603,1,ok,2026-12-17T21:20Z
-fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,defekt,2026-12-17T21:20Z
 fahrtreppe,159-52,867,Hans-Böckler-Platz/Bf West,50.94367,6.93296,1,defekt,2026-12-17T21:20Z
 fahrtreppe,159-53,867,Hans-Böckler-Platz/Bf West,50.94361,6.93302,1,ok,2026-12-17T21:20Z
 fahrtreppe,159-54,867,Hans-Böckler-Platz/Bf West,50.94358,6.933,1,ok,2026-12-17T21:20Z
