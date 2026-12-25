@@ -1,8 +1,8 @@
 {
-  "inventory_day": "2026-12-25",
+  "inventory_day": "2026-12-26",
   "last_ok": {
-    "aufzug": "2026-12-25T22:52Z",
-    "fahrtreppe": "2026-12-25T22:52Z"
+    "aufzug": "2026-12-25T23:07Z",
+    "fahrtreppe": "2026-12-25T23:07Z"
   },
-  "last_run": "2026-12-25T22:52Z"
+  "last_run": "2026-12-25T23:07Z"
 }
