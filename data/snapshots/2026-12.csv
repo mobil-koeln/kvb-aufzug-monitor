@@ -1795,3 +1795,5 @@ ts,typ,feed_ts,status,anlagen,gestoert
 2026-12-26T18:52Z,fahrtreppe,,fehler,264,42
 2026-12-26T19:07Z,aufzug,,fehler,65,1
 2026-12-26T19:07Z,fahrtreppe,,fehler,264,42
+2026-12-26T19:22Z,aufzug,2026-12-26T19:20Z,ok,65,1
+2026-12-26T19:22Z,fahrtreppe,2026-12-26T19:12Z,ok,264,42
