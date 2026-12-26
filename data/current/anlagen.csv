@@ -87,7 +87,7 @@ fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
@@ -233,7 +233,7 @@ fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-1
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-51,512,Kalk Post,50.93741,6.99873,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-52,512,Kalk Post,50.93766,6.99879,1,defekt,2026-12-17T21:20Z
-fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
