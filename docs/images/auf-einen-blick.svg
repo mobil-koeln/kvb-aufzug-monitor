@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236" role="img" aria-label="Aufzüge und Fahrtreppen der KVB auf einen Blick: Aufzüge gestört 1 von 65, Fahrtreppen gestört 42 von 264, Aufzüge verfügbar (Ø 10 Tage) 97,5 %, längste Aufzugstörung ≥ 9 Tage">
+<rect x="0.5" y="0.5" width="799" height="235" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">AUFZÜGE UND FAHRTREPPEN · KÖLN</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 26. DEZ 2026 · 19:37 UHR</text>
+<text x="24.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">1 von 65</text>
+<text x="24.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Aufzüge gestört</text>
+<text x="212.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">42 von 264</text>
+<text x="212.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Fahrtreppen gestört</text>
+<line x1="198.0" x2="198.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="400.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">97,5 %</text>
+<text x="400.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Aufzüge verfügbar (Ø 10 Tage)</text>
+<line x1="386.0" x2="386.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="588.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">≥ 9 Tage</text>
+<text x="588.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">längste Aufzugstörung</text>
+<line x1="574.0" x2="574.0" y1="60" y2="114" stroke="#2A3038"/>
+<clipPath id="streifen"><rect x="24" y="138" width="752" height="30" rx="7"/></clipPath>
+<g clip-path="url(#streifen)">
+<rect x="24.0" y="138" width="97.9" height="30" fill="#E2001A"/>
+<rect x="124.9" y="138" width="651.1" height="30" fill="#C9D1D9"/>
+</g>
+<text x="72.9" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">gestört 43</text>
+<text x="450.4" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#161B22" text-anchor="middle" letter-spacing="0.0">in Betrieb 286</text>
+<text x="24.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Aufzug gestört: Dom/Hbf</text>
+<text x="776.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">42 Haltestellen</text>
+</svg>

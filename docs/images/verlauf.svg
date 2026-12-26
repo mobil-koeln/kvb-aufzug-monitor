@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="392" viewBox="0 0 800 392" role="img" aria-label="Gestörte Anlagen je Tag an 10 Tagen: Aufzüge 2,5 %, Fahrtreppen 19,9 %">
+<rect x="0.5" y="0.5" width="799" height="391" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">VERLAUF</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 26. DEZ 2026 · 19:37 UHR</text>
+<text x="24.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">AUFZÜGE</text>
+<text x="24.0" y="130.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">2,5 %</text>
+<text x="24.0" y="151.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">im Mittel gestört (Ø 10 Tage)</text>
+<line x1="286" x2="776" y1="184.0" y2="184.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="188.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">0 %</text>
+<line x1="286" x2="776" y1="132.0" y2="132.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="136.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">2,5 %</text>
+<line x1="286" x2="776" y1="80.0" y2="80.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="84.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">5 %</text>
+<path d="M287.5,184.0V122.5Q287.5,120.0 290.0,120.0H317.0Q319.5,120.0 319.5,122.5V184.0Z" fill="#B3172B"/>
+<path d="M322.5,184.0V144.8Q322.5,142.3 325.0,142.3H352.0Q354.5,142.3 354.5,144.8V184.0Z" fill="#B3172B"/>
+<path d="M357.5,184.0V141.8Q357.5,139.3 360.0,139.3H387.0Q389.5,139.3 389.5,141.8V184.0Z" fill="#B3172B"/>
+<path d="M392.5,184.0V136.5Q392.5,134.0 395.0,134.0H422.0Q424.5,134.0 424.5,136.5V184.0Z" fill="#B3172B"/>
+<path d="M427.5,184.0V113.2Q427.5,110.7 430.0,110.7H457.0Q459.5,110.7 459.5,113.2V184.0Z" fill="#B3172B"/>
+<path d="M462.5,184.0V94.5Q462.5,92.0 465.0,92.0H492.0Q494.5,92.0 494.5,94.5V184.0Z" fill="#B3172B"/>
+<path d="M497.5,184.0V116.5Q497.5,114.0 500.0,114.0H527.0Q529.5,114.0 529.5,116.5V184.0Z" fill="#B3172B"/>
+<path d="M532.5,184.0V154.5Q532.5,152.0 535.0,152.0H562.0Q564.5,152.0 564.5,154.5V184.0Z" fill="#B3172B"/>
+<path d="M567.5,184.0V153.8Q567.5,151.3 570.0,151.3H597.0Q599.5,151.3 599.5,153.8V184.0Z" fill="#B3172B"/>
+<path d="M602.5,184.0V153.3Q602.5,150.8 605.0,150.8H632.0Q634.5,150.8 634.5,153.3V184.0Z" fill="#E2001A"/>
+<line x1="24" x2="776" y1="200" y2="200" stroke="#2A3038"/>
+<text x="24.0" y="232.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">FAHRTREPPEN</text>
+<text x="24.0" y="272.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">19,9 %</text>
+<text x="24.0" y="293.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">im Mittel gestört (Ø 10 Tage)</text>
+<line x1="286" x2="776" y1="326.0" y2="326.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="330.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">0 %</text>
+<line x1="286" x2="776" y1="274.0" y2="274.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="278.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">12,5 %</text>
+<line x1="286" x2="776" y1="222.0" y2="222.0" stroke="#2A3038" stroke-width="1"/>
+<text x="278.0" y="226.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">25 %</text>
+<path d="M287.5,326.0V235.5Q287.5,233.0 290.0,233.0H317.0Q319.5,233.0 319.5,235.5V326.0Z" fill="#B3172B"/>
+<path d="M322.5,326.0V232.6Q322.5,230.1 325.0,230.1H352.0Q354.5,230.1 354.5,232.6V326.0Z" fill="#B3172B"/>
+<path d="M357.5,326.0V227.2Q357.5,224.7 360.0,224.7H387.0Q389.5,224.7 389.5,227.2V326.0Z" fill="#B3172B"/>
+<path d="M392.5,326.0V231.1Q392.5,228.6 395.0,228.6H422.0Q424.5,228.6 424.5,231.1V326.0Z" fill="#B3172B"/>
+<path d="M427.5,326.0V234.7Q427.5,232.2 430.0,232.2H457.0Q459.5,232.2 459.5,234.7V326.0Z" fill="#B3172B"/>
+<path d="M462.5,326.0V252.7Q462.5,250.2 465.0,250.2H492.0Q494.5,250.2 494.5,252.7V326.0Z" fill="#B3172B"/>
+<path d="M497.5,326.0V249.4Q497.5,246.9 500.0,246.9H527.0Q529.5,246.9 529.5,249.4V326.0Z" fill="#B3172B"/>
+<path d="M532.5,326.0V259.4Q532.5,256.9 535.0,256.9H562.0Q564.5,256.9 564.5,259.4V326.0Z" fill="#B3172B"/>
+<path d="M567.5,326.0V263.4Q567.5,260.9 570.0,260.9H597.0Q599.5,260.9 599.5,263.4V326.0Z" fill="#B3172B"/>
+<path d="M602.5,326.0V264.6Q602.5,262.1 605.0,262.1H632.0Q634.5,262.1 634.5,264.6V326.0Z" fill="#E2001A"/>
+<text x="338.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">18.12.</text>
+<text x="408.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">20.12.</text>
+<text x="478.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">22.12.</text>
+<text x="548.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">24.12.</text>
+<text x="618.5" y="344.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9AA4B2" text-anchor="middle" letter-spacing="0.0">26.12.</text>
+<text x="24.0" y="378.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6E7681" text-anchor="start" letter-spacing="0.0">Mittlerer Anteil gestörter Anlagen je Tag, höchstens 90 Tage; hellrot ist der laufende Tag.</text>
+</svg>
