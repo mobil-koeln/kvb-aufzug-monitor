@@ -54,7 +54,7 @@ aufzug,093-02,521,Vingst,50.93276,7.02108,1,ok,2026-12-17T21:20Z
 aufzug,100-01,665,Bensberg,50.96377,7.16141,1,ok,2026-12-17T21:20Z
 aufzug,141-01,27,Rudolfplatz,50.93626,6.93915,1,ok,2026-12-17T21:20Z
 aufzug,141-02,27,Rudolfplatz,50.93613,6.93884,1,ok,2026-12-17T21:20Z
-aufzug,143-01,32,Christophstr./Mediapark,50.94452,6.94231,1,ok,2026-12-17T21:20Z
+aufzug,143-01,32,Christophstr./Mediapark,50.94452,6.94231,1,defekt,2026-12-17T21:20Z
 aufzug,143-02,32,Christophstr./Mediapark,50.94461,6.94214,1,ok,2026-12-17T21:20Z
 aufzug,153-01,264,Akazienweg,50.96069,6.89396,1,ok,2026-12-17T21:20Z
 aufzug,154-01,262,Rochusplatz,50.95699,6.90229,1,ok,2026-12-17T21:20Z
@@ -115,13 +115,13 @@ fahrtreppe,012-61,9,Breslauer Platz/Hbf,50.94407,6.95932,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-62,9,Breslauer Platz/Hbf,50.94405,6.9593,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-51,6,Rathaus,50.938,6.9598,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-52,6,Rathaus,50.938,6.95977,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
-fahrtreppe,013-62,6,Rathaus,50.93798,6.9597,1,defekt,2026-12-17T21:20Z
+fahrtreppe,013-62,6,Rathaus,50.93798,6.9597,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
@@ -210,7 +210,7 @@ fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
-fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,defekt,2026-12-17T21:20Z
 fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-55,1,Heumarkt,50.93598,6.96021,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
@@ -253,7 +253,7 @@ fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
