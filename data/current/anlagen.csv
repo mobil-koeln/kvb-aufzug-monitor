@@ -83,11 +83,11 @@ fahrtreppe,005-52,305,Lohsestr.,50.95856,6.95519,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-53,305,Lohsestr.,50.95774,6.95558,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-54,305,Lohsestr.,50.9577,6.95535,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-55,305,Lohsestr.,50.95875,6.95476,1,ok,2026-12-17T21:20Z
-fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,defekt,2026-12-17T21:20Z
+fahrtreppe,005-56,305,Lohsestr.,50.95878,6.95521,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-51,304,Florastr.,50.96509,6.9535,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-52,304,Florastr.,50.96503,6.95376,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
@@ -171,7 +171,7 @@ fahrtreppe,019-63,20,Bonner Wall,50.91592,6.96098,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-64,20,Bonner Wall,50.91627,6.96088,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-55,7,Appellhofplatz,50.94011,6.95055,1,defekt,2026-12-17T21:20Z
 fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
-fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
+fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,defekt,2026-12-17T21:20Z
 fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
@@ -198,7 +198,7 @@ fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,defekt,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
-fahrtreppe,060-52,570,Mülheim Wiener Platz,50.9618,7.00446,1,defekt,2026-12-17T21:20Z
+fahrtreppe,060-52,570,Mülheim Wiener Platz,50.9618,7.00446,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-53,570,Mülheim Wiener Platz,50.96154,7.0052,1,defekt,2026-12-17T21:20Z
 fahrtreppe,060-54,570,Mülheim Wiener Platz,50.96156,7.00521,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-55,570,Mülheim Wiener Platz,50.96167,7.00411,1,ok,2026-12-17T21:20Z
