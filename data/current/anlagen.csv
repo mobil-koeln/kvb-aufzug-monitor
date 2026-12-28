@@ -188,7 +188,7 @@ fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
-fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,ok,2026-12-17T21:20Z
+fahrtreppe,041-51,385,Chorweiler,51.02049,6.89781,1,defekt,2026-12-17T21:20Z
 fahrtreppe,051-51,317,Amsterdamer Str./Gürtel,50.9708,6.96879,1,ok,2026-12-17T21:20Z
 fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12-17T21:20Z
 fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
@@ -247,7 +247,7 @@ fahrtreppe,093-52,521,Vingst,50.93289,7.02144,1,defekt,2026-12-17T21:20Z
 fahrtreppe,095-51,517,Fuldaer Str.,50.94149,7.02236,1,ok,2026-12-17T21:20Z
 fahrtreppe,095-52,517,Fuldaer Str.,50.94167,7.02234,1,ok,2026-12-17T21:20Z
 fahrtreppe,100-51,665,Bensberg,50.96395,7.16103,1,defekt,2026-12-17T21:20Z
-fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,defekt,2026-12-17T21:20Z
+fahrtreppe,100-52,665,Bensberg,50.96387,7.1613,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
