@@ -62,7 +62,7 @@ aufzug,155-01,255,Leyendeckerstr.,50.95485,6.90867,1,ok,2026-12-17T21:20Z
 aufzug,156-01,251,Venloer Str./Gürtel,50.9506,6.91607,1,ok,2026-12-17T21:20Z
 aufzug,157-01,237,Körnerstr.,50.94819,6.92061,1,ok,2026-12-17T21:20Z
 aufzug,158-01,236,Piusstr.,50.94607,6.92572,1,ok,2026-12-17T21:20Z
-aufzug,159-01,867,Hans-Böckler-Platz/Bf West,50.9433,6.93371,1,defekt,2026-12-17T21:20Z
+aufzug,159-01,867,Hans-Böckler-Platz/Bf West,50.9433,6.93371,1,ok,2026-12-17T21:20Z
 aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T21:20Z
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
@@ -291,7 +291,7 @@ fahrtreppe,153-52,264,Akazienweg,50.96064,6.89382,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-53,264,Akazienweg,50.9605,6.89429,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-54,264,Akazienweg,50.96051,6.8943,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
-fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,defekt,2026-12-17T21:20Z
 fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,defekt,2026-12-17T21:20Z
 fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
