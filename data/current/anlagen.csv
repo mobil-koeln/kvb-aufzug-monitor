@@ -62,7 +62,7 @@ aufzug,155-01,255,Leyendeckerstr.,50.95485,6.90867,1,ok,2026-12-17T21:20Z
 aufzug,156-01,251,Venloer Str./Gürtel,50.9506,6.91607,1,ok,2026-12-17T21:20Z
 aufzug,157-01,237,Körnerstr.,50.94819,6.92061,1,ok,2026-12-17T21:20Z
 aufzug,158-01,236,Piusstr.,50.94607,6.92572,1,ok,2026-12-17T21:20Z
-aufzug,159-01,867,Hans-Böckler-Platz/Bf West,50.9433,6.93371,1,ok,2026-12-17T21:20Z
+aufzug,159-01,867,Hans-Böckler-Platz/Bf West,50.9433,6.93371,1,defekt,2026-12-17T21:20Z
 aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T21:20Z
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
@@ -107,7 +107,7 @@ fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
-fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
