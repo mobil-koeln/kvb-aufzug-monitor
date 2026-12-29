@@ -126,7 +126,7 @@ fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-53,1,Heumarkt,50.93527,6.95647,1,ok,2026-12-17T21:20Z
-fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,defekt,2026-12-17T21:20Z
 fahrtreppe,014-61,1,Heumarkt,50.93551,6.95842,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-62,1,Heumarkt,50.93554,6.9584,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-63,1,Heumarkt,50.93542,6.95848,1,ok,2026-12-17T21:20Z
@@ -174,7 +174,7 @@ fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,defekt,2026-12-17T21:20Z
 fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
-fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
+fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,defekt,2026-12-17T21:20Z
 fahrtreppe,022-53,7,Appellhofplatz,50.94121,6.95036,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-54,7,Appellhofplatz,50.94114,6.95087,1,ok,2026-12-17T21:20Z
 fahrtreppe,033-51,3,Poststr.,50.93124,6.95019,1,defekt,2026-12-17T21:20Z
@@ -210,7 +210,7 @@ fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
-fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,ok,2026-12-17T21:20Z
+fahrtreppe,081-53,1,Heumarkt,50.93583,6.95915,1,defekt,2026-12-17T21:20Z
 fahrtreppe,081-54,1,Heumarkt,50.93574,6.95952,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-55,1,Heumarkt,50.93598,6.96021,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-51,802,Bf Deutz/Messe,50.93975,6.97856,1,ok,2026-12-17T21:20Z
@@ -294,7 +294,7 @@ fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,ok,2026-12-17T21:20Z
-fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,defekt,2026-12-17T21:20Z
+fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-56,262,Rochusplatz,50.95723,6.90181,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-57,262,Rochusplatz,50.95709,6.90169,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-51,255,Leyendeckerstr.,50.9545,6.90985,1,ok,2026-12-17T21:20Z
@@ -310,7 +310,7 @@ fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T2
 fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-60,251,Venloer Str./Gürtel,50.95034,6.91649,1,ok,2026-12-17T21:20Z
 fahrtreppe,157-51,237,Körnerstr.,50.94847,6.92011,1,ok,2026-12-17T21:20Z
@@ -321,7 +321,7 @@ fahrtreppe,158-51,236,Piusstr.,50.94614,6.92567,1,defekt,2026-12-17T21:20Z
 fahrtreppe,158-52,236,Piusstr.,50.94583,6.92613,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-53,236,Piusstr.,50.94592,6.92602,1,ok,2026-12-17T21:20Z
 fahrtreppe,158-54,236,Piusstr.,50.94593,6.92603,1,ok,2026-12-17T21:20Z
-fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,ok,2026-12-17T21:20Z
+fahrtreppe,159-51,867,Hans-Böckler-Platz/Bf West,50.94365,6.93294,1,defekt,2026-12-17T21:20Z
 fahrtreppe,159-52,867,Hans-Böckler-Platz/Bf West,50.94367,6.93296,1,defekt,2026-12-17T21:20Z
 fahrtreppe,159-53,867,Hans-Böckler-Platz/Bf West,50.94361,6.93302,1,ok,2026-12-17T21:20Z
 fahrtreppe,159-54,867,Hans-Böckler-Platz/Bf West,50.94358,6.933,1,ok,2026-12-17T21:20Z
