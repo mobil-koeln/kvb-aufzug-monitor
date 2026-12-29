@@ -107,7 +107,7 @@ fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
-fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
@@ -294,7 +294,7 @@ fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-52,262,Rochusplatz,50.95665,6.90336,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-53,262,Rochusplatz,50.95708,6.90204,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-54,262,Rochusplatz,50.95649,6.90355,1,ok,2026-12-17T21:20Z
-fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,ok,2026-12-17T21:20Z
+fahrtreppe,154-55,262,Rochusplatz,50.95662,6.90366,1,defekt,2026-12-17T21:20Z
 fahrtreppe,154-56,262,Rochusplatz,50.95723,6.90181,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-57,262,Rochusplatz,50.95709,6.90169,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-51,255,Leyendeckerstr.,50.9545,6.90985,1,ok,2026-12-17T21:20Z
