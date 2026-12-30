@@ -90,7 +90,7 @@ fahrtreppe,006-53,304,Florastr.,50.96491,6.95374,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-54,304,Florastr.,50.96489,6.95354,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-55,304,Florastr.,50.96406,6.9539,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-56,304,Florastr.,50.96404,6.9537,1,ok,2026-12-17T21:20Z
-fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,defekt,2026-12-17T21:20Z
+fahrtreppe,006-57,304,Florastr.,50.96387,6.95398,1,ok,2026-12-17T21:20Z
 fahrtreppe,006-58,304,Florastr.,50.96384,6.95375,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-51,303,Neusser Str./Gürtel,50.97219,6.95128,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-52,303,Neusser Str./Gürtel,50.97225,6.95121,1,ok,2026-12-17T21:20Z
@@ -126,7 +126,7 @@ fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-53,1,Heumarkt,50.93527,6.95647,1,ok,2026-12-17T21:20Z
-fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,defekt,2026-12-17T21:20Z
+fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-61,1,Heumarkt,50.93551,6.95842,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-62,1,Heumarkt,50.93554,6.9584,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-63,1,Heumarkt,50.93542,6.95848,1,ok,2026-12-17T21:20Z
@@ -184,7 +184,7 @@ fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,defekt,2026-12-17T21:20Z
+fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
@@ -194,7 +194,7 @@ fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12
 fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
-fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,defekt,2026-12-17T21:20Z
+fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21:20Z
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
@@ -262,7 +262,7 @@ fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-52,30,Friesenplatz,50.94037,6.9398,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-54,30,Friesenplatz,50.94028,6.94008,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-56,30,Friesenplatz,50.94073,6.94022,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-57,30,Friesenplatz,50.94079,6.9399,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-58,30,Friesenplatz,50.94079,6.93986,1,ok,2026-12-17T21:20Z
