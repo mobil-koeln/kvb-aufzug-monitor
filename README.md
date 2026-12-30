@@ -1,7 +1,7 @@
 # KVB-Aufzug-Monitor · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-30.%20Dezember%202026%2C%2001%3A37%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 30. Dezember 2026, 01:37 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-5%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 5 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-41%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 41 von 264"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-30.%20Dezember%202026%2C%2002%3A07%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 30. Dezember 2026, 02:07 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-5%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 5 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-41%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 41 von 264"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
@@ -22,7 +22,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/6f9fe1d6a9d1add9b9d84da6eb6231190f0e3642/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/1288fd6ce7fd8d2ff172efc71c7f7f1bbb600952/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
 </p>
 
@@ -41,8 +41,8 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Beendete Störungen an Fahrtreppen seit Beginn | 205 |
 | … typische Dauer (Median) | 3 Std. |
 | Haltestellen mit Aufzug oder Fahrtreppe | 42 |
-| Abrufe seit Beginn (17. Dezember 2026) | 1.220 |
-| … davon brauchbar | 1.081 |
+| Abrufe seit Beginn (17. Dezember 2026) | 1.221 |
+| … davon brauchbar | 1.082 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -50,7 +50,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Was ist gerade gestört?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/6f9fe1d6a9d1add9b9d84da6eb6231190f0e3642/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/1288fd6ce7fd8d2ff172efc71c7f7f1bbb600952/docs/images/karte.svg" width="800"
        alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
 </p>
 
@@ -63,7 +63,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Bf Deutz/Messe | `083-01` | Di 29.12., 15:52 Uhr | 10 Std. |
 | Hans-Böckler-Platz/Bf West | `159-01` | Di 29.12., 16:52 Uhr | 9 Std. |
 | Chlodwigplatz | `018-01` | Di 29.12., 23:52 Uhr | 2 Std. |
-| Körnerstr. | `157-01` | Mi 30.12., 01:22 Uhr | 15 Min. |
+| Körnerstr. | `157-01` | Mi 30.12., 01:22 Uhr | 45 Min. |
 <!-- /generated:aufzug-gestoert -->
 
 ### Fahrtreppen
@@ -110,11 +110,11 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Bf Mülheim | `061-52` | Do 24.12., 12:52 Uhr | 6 Tage |
 | Piusstr. | `158-51` | Sa 26.12., 13:07 Uhr | 4 Tage |
 | Fuldaer Str. | `095-52` | Mo 28.12., 17:52 Uhr | 32 Std. |
-| Hansaring | `001-53` | Di 29.12., 23:07 Uhr | 2 Std. |
-| Mülheim Wiener Platz | `060-57` | Di 29.12., 23:07 Uhr | 2 Std. |
+| Hansaring | `001-53` | Di 29.12., 23:07 Uhr | 3 Std. |
+| Mülheim Wiener Platz | `060-57` | Di 29.12., 23:07 Uhr | 3 Std. |
 | Rathaus | `013-63` | Mi 30.12., 00:07 Uhr | 2 Std. |
 | Rudolfplatz | `141-56` | Mi 30.12., 00:07 Uhr | 2 Std. |
-| Akazienweg | `153-51` | Mi 30.12., 01:07 Uhr | 30 Min. |
+| Akazienweg | `153-51` | Mi 30.12., 01:07 Uhr | 1 Std. |
 <!-- /generated:fahrtreppe-gestoert -->
 
 </details>
@@ -122,7 +122,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie lange dauert es?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/6f9fe1d6a9d1add9b9d84da6eb6231190f0e3642/docs/images/dauer.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/1288fd6ce7fd8d2ff172efc71c7f7f1bbb600952/docs/images/dauer.svg" width="800"
        alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
 </p>
 
@@ -161,7 +161,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie zuverlässig sind die Haltestellen?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/6f9fe1d6a9d1add9b9d84da6eb6231190f0e3642/docs/images/verfuegbarkeit.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/1288fd6ce7fd8d2ff172efc71c7f7f1bbb600952/docs/images/verfuegbarkeit.svg" width="800"
        alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
 </p>
 
@@ -181,18 +181,18 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Hansaring | 2 | 100,0 % | 4 | 49,3 % |
 | Poststr. | 2 | 100,0 % | 1 | 0,0 % |
 | Fuldaer Str. | – | – | 2 | 67,4 % |
-| Bf Deutz/Messe | 3 | 98,5 % | 14 | 61,7 % |
-| Breslauer Platz/Hbf | 2 | 95,3 % | 12 | 67,2 % |
-| Dom/Hbf | 4 | 75,0 % | 8 | 70,1 % |
+| Bf Deutz/Messe | 3 | 98,4 % | 14 | 61,7 % |
+| Breslauer Platz/Hbf | 2 | 95,3 % | 12 | 67,3 % |
+| Dom/Hbf | 4 | 75,0 % | 8 | 70,2 % |
 | Rudolfplatz | 2 | 100,0 % | 10 | 68,7 % |
 | Kalk Post | 2 | 100,0 % | 5 | 64,6 % |
 | Amsterdamer Str./Gürtel | 2 | 100,0 % | 2 | 49,7 % |
 | Vingst | 2 | 100,0 % | 2 | 50,0 % |
 | Severinstr. | 4 | 100,0 % | 7 | 66,1 % |
 | Mülheim Wiener Platz | 2 | 100,0 % | 7 | 72,9 % |
-| Chlodwigplatz | 1 | 99,4 % | 11 | 78,3 % |
+| Chlodwigplatz | 1 | 99,2 % | 11 | 78,3 % |
 | Appellhofplatz | 2 | 100,0 % | 8 | 75,1 % |
-| Hans-Böckler-Platz/Bf West | 2 | 96,3 % | 7 | 76,4 % |
+| Hans-Böckler-Platz/Bf West | 2 | 96,2 % | 7 | 76,4 % |
 | Piusstr. | 1 | 100,0 % | 4 | 77,4 % |
 | Kalk Kapelle | 2 | 100,0 % | 6 | 76,4 % |
 | Lohsestr. | – | – | 6 | 84,7 % |
@@ -208,12 +208,12 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Rochusplatz | 1 | 100,0 % | 7 | 95,9 % |
 | Geldernstr./Parkgürtel | – | – | 4 | 97,8 % |
 | Deutz Technische Hochschule | – | – | 4 | 98,5 % |
-| Körnerstr. | 1 | 99,9 % | 4 | 98,5 % |
+| Körnerstr. | 1 | 99,7 % | 4 | 98,5 % |
 | Bonner Wall | 2 | 100,0 % | 8 | 99,3 % |
 | Chorweiler | – | – | 1 | 99,5 % |
 | Boltensternstr. | 2 | 99,5 % | – | – |
 | Rathaus | 1 | 100,0 % | 5 | 99,6 % |
-| Akazienweg | 1 | 100,0 % | 4 | 100,0 % |
+| Akazienweg | 1 | 100,0 % | 4 | 99,9 % |
 | Heimersdorf | 2 | 100,0 % | – | – |
 | Leyendeckerstr. | 1 | 100,0 % | 6 | 100,0 % |
 | Reichenspergerplatz | – | – | 2 | 100,0 % |
@@ -224,7 +224,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/6f9fe1d6a9d1add9b9d84da6eb6231190f0e3642/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/1288fd6ce7fd8d2ff172efc71c7f7f1bbb600952/docs/images/verlauf.svg" width="800"
        alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
 </p>
 
@@ -234,7 +234,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verlauf -->
 | Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
 | :--- | ---: | ---: | ---: |
-| Mi 30.12. | 6,4 % | 15,3 % | 7 |
+| Mi 30.12. | 6,7 % | 15,3 % | 8 |
 | Di 29.12. | 3,6 % | 15,1 % | 91 |
 | Mo 28.12. | 2,8 % | 15,6 % | 88 |
 | So 27.12. | 1,8 % | 15,9 % | 93 |
