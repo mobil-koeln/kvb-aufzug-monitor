@@ -126,7 +126,7 @@ fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-52,1,Heumarkt,50.9354,6.95881,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-53,1,Heumarkt,50.93527,6.95647,1,ok,2026-12-17T21:20Z
-fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,ok,2026-12-17T21:20Z
+fahrtreppe,014-54,1,Heumarkt,50.93528,6.95647,1,defekt,2026-12-17T21:20Z
 fahrtreppe,014-61,1,Heumarkt,50.93551,6.95842,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-62,1,Heumarkt,50.93554,6.9584,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-63,1,Heumarkt,50.93542,6.95848,1,ok,2026-12-17T21:20Z
@@ -156,7 +156,7 @@ fahrtreppe,018-53,18,Chlodwigplatz,50.92111,6.95998,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-54,18,Chlodwigplatz,50.9208,6.95978,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-55,18,Chlodwigplatz,50.92092,6.95934,1,defekt,2026-12-17T21:20Z
 fahrtreppe,018-56,18,Chlodwigplatz,50.92121,6.95935,1,ok,2026-12-17T21:20Z
-fahrtreppe,018-57,18,Chlodwigplatz,50.92175,6.95928,1,ok,2026-12-17T21:20Z
+fahrtreppe,018-57,18,Chlodwigplatz,50.92175,6.95928,1,defekt,2026-12-17T21:20Z
 fahrtreppe,018-61,18,Chlodwigplatz,50.92153,6.95952,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-62,18,Chlodwigplatz,50.92111,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,018-63,18,Chlodwigplatz,50.92112,6.95964,1,ok,2026-12-17T21:20Z
@@ -184,7 +184,7 @@ fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,defekt,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
@@ -194,7 +194,7 @@ fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12
 fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
-fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21:20Z
+fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
@@ -227,7 +227,7 @@ fahrtreppe,083-61,802,Bf Deutz/Messe,50.9398,6.97735,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-62,802,Bf Deutz/Messe,50.93979,6.97734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,083-63,802,Bf Deutz/Messe,50.93993,6.9774,1,ok,2026-12-17T21:20Z
 fahrtreppe,083-64,802,Bf Deutz/Messe,50.93994,6.9774,1,ok,2026-12-17T21:20Z
-fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,defekt,2026-12-17T21:20Z
+fahrtreppe,084-51,44,Deutz Technische Hochschule,50.93645,6.98578,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-52,44,Deutz Technische Hochschule,50.9367,6.98593,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-53,44,Deutz Technische Hochschule,50.93679,6.98558,1,ok,2026-12-17T21:20Z
 fahrtreppe,084-54,44,Deutz Technische Hochschule,50.93658,6.98545,1,ok,2026-12-17T21:20Z
