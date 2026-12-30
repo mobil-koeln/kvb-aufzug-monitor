@@ -99,7 +99,7 @@ fahrtreppe,007-54,303,Neusser Str./Gürtel,50.97236,6.95111,1,ok,2026-12-17T21:2
 fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
-fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,defekt,2026-12-17T21:20Z
+fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
@@ -194,7 +194,7 @@ fahrtreppe,051-52,317,Amsterdamer Str./Gürtel,50.97092,6.96879,1,defekt,2026-12
 fahrtreppe,053-51,325,Geldernstr./Parkgürtel,50.96838,6.93973,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-52,325,Geldernstr./Parkgürtel,50.96824,6.93977,1,ok,2026-12-17T21:20Z
 fahrtreppe,053-53,325,Geldernstr./Parkgürtel,50.9685,6.94094,1,ok,2026-12-17T21:20Z
-fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,defekt,2026-12-17T21:20Z
+fahrtreppe,053-54,325,Geldernstr./Parkgürtel,50.9684,6.94097,1,ok,2026-12-17T21:20Z
 fahrtreppe,054-51,326,Escher Str.,50.96467,6.93395,1,defekt,2026-12-17T21:20Z
 fahrtreppe,054-52,326,Escher Str.,50.96474,6.93379,1,ok,2026-12-17T21:20Z
 fahrtreppe,060-51,570,Mülheim Wiener Platz,50.96178,7.00445,1,ok,2026-12-17T21:20Z
@@ -300,7 +300,7 @@ fahrtreppe,154-57,262,Rochusplatz,50.95709,6.90169,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-51,255,Leyendeckerstr.,50.9545,6.90985,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-52,255,Leyendeckerstr.,50.95447,6.90982,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
-fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,defekt,2026-12-17T21:20Z
+fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
