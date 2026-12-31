@@ -102,7 +102,7 @@ fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-53,752,Dom/Hbf,50.94175,6.95793,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-54,752,Dom/Hbf,50.94187,6.95561,1,ok,2026-12-17T21:20Z
-fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,ok,2026-12-17T21:20Z
+fahrtreppe,011-55,752,Dom/Hbf,50.94184,6.95657,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
@@ -255,7 +255,7 @@ fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-59,27,Rudolfplatz,50.93618,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-60,27,Rudolfplatz,50.93621,6.93929,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
@@ -287,7 +287,7 @@ fahrtreppe,143-52,32,Christophstr./Mediapark,50.9446,6.9426,1,ok,2026-12-17T21:2
 fahrtreppe,143-53,32,Christophstr./Mediapark,50.94474,6.94227,1,defekt,2026-12-17T21:20Z
 fahrtreppe,143-54,32,Christophstr./Mediapark,50.94475,6.94225,1,defekt,2026-12-17T21:20Z
 fahrtreppe,153-51,264,Akazienweg,50.96077,6.89398,1,ok,2026-12-17T21:20Z
-fahrtreppe,153-52,264,Akazienweg,50.96064,6.89382,1,defekt,2026-12-17T21:20Z
+fahrtreppe,153-52,264,Akazienweg,50.96064,6.89382,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-53,264,Akazienweg,50.9605,6.89429,1,ok,2026-12-17T21:20Z
 fahrtreppe,153-54,264,Akazienweg,50.96051,6.8943,1,ok,2026-12-17T21:20Z
 fahrtreppe,154-51,262,Rochusplatz,50.95663,6.90333,1,ok,2026-12-17T21:20Z
