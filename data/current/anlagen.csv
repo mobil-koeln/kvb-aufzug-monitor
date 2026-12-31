@@ -74,8 +74,8 @@ fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,defekt,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -120,7 +120,7 @@ fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-51,6,Rathaus,50.938,6.9598,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-52,6,Rathaus,50.938,6.95977,1,ok,2026-12-17T21:20Z
-fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,defekt,2026-12-17T21:20Z
+fahrtreppe,013-61,6,Rathaus,50.93847,6.95974,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-62,6,Rathaus,50.93798,6.9597,1,ok,2026-12-17T21:20Z
 fahrtreppe,013-63,6,Rathaus,50.93798,6.95968,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-51,1,Heumarkt,50.93571,6.95878,1,ok,2026-12-17T21:20Z
@@ -133,7 +133,7 @@ fahrtreppe,014-63,1,Heumarkt,50.93542,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-64,1,Heumarkt,50.93539,6.9585,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-65,1,Heumarkt,50.9352,6.95727,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-66,1,Heumarkt,50.93522,6.95726,1,ok,2026-12-17T21:20Z
-fahrtreppe,014-71,1,Heumarkt,50.93545,6.95795,1,defekt,2026-12-17T21:20Z
+fahrtreppe,014-71,1,Heumarkt,50.93545,6.95795,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-72,1,Heumarkt,50.93544,6.95797,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-73,1,Heumarkt,50.93507,6.95757,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-74,1,Heumarkt,50.93508,6.95754,1,ok,2026-12-17T21:20Z
@@ -262,7 +262,7 @@ fahrtreppe,142-51,30,Friesenplatz,50.94038,6.93976,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-52,30,Friesenplatz,50.94037,6.9398,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-53,30,Friesenplatz,50.94029,6.94003,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-54,30,Friesenplatz,50.94028,6.94008,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-55,30,Friesenplatz,50.94073,6.94024,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-56,30,Friesenplatz,50.94073,6.94022,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-57,30,Friesenplatz,50.94079,6.9399,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-58,30,Friesenplatz,50.94079,6.93986,1,ok,2026-12-17T21:20Z
