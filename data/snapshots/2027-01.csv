@@ -43,3 +43,5 @@ ts,typ,feed_ts,status,anlagen,gestoert
 2027-01-01T03:52Z,fahrtreppe,2027-01-01T03:42Z,ok,264,41
 2027-01-01T04:07Z,aufzug,2027-01-01T04:00Z,ok,65,2
 2027-01-01T04:07Z,fahrtreppe,2027-01-01T04:03Z,ok,264,41
+2027-01-01T04:22Z,aufzug,2027-01-01T04:20Z,ok,65,2
+2027-01-01T04:22Z,fahrtreppe,2027-01-01T04:03Z,ok,264,41
