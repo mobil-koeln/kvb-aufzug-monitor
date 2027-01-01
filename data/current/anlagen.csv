@@ -67,7 +67,7 @@ aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T2
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
-fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
+fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,defekt,2026-12-17T21:20Z
 fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -96,7 +96,7 @@ fahrtreppe,007-51,303,Neusser Str./Gürtel,50.97219,6.95128,1,ok,2026-12-17T21:2
 fahrtreppe,007-52,303,Neusser Str./Gürtel,50.97225,6.95121,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-53,303,Neusser Str./Gürtel,50.9723,6.95166,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-54,303,Neusser Str./Gürtel,50.97236,6.95111,1,ok,2026-12-17T21:20Z
-fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,defekt,2026-12-17T21:20Z
+fahrtreppe,007-55,303,Neusser Str./Gürtel,50.97242,6.95157,1,ok,2026-12-17T21:20Z
 fahrtreppe,007-56,303,Neusser Str./Gürtel,50.97248,6.95149,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-51,752,Dom/Hbf,50.94223,6.95825,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-52,752,Dom/Hbf,50.94193,6.9579,1,ok,2026-12-17T21:20Z
@@ -137,7 +137,7 @@ fahrtreppe,014-71,1,Heumarkt,50.93545,6.95795,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-72,1,Heumarkt,50.93544,6.95797,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-73,1,Heumarkt,50.93507,6.95757,1,ok,2026-12-17T21:20Z
 fahrtreppe,014-74,1,Heumarkt,50.93508,6.95754,1,ok,2026-12-17T21:20Z
-fahrtreppe,016-51,11,Severinstr.,50.92882,6.95751,1,defekt,2026-12-17T21:20Z
+fahrtreppe,016-51,11,Severinstr.,50.92882,6.95751,1,ok,2026-12-17T21:20Z
 fahrtreppe,016-52,11,Severinstr.,50.9288,6.95745,1,ok,2026-12-17T21:20Z
 fahrtreppe,016-53,11,Severinstr.,50.92889,6.95734,1,defekt,2026-12-17T21:20Z
 fahrtreppe,016-61,11,Severinstr.,50.92963,6.95712,1,ok,2026-12-17T21:20Z
@@ -171,7 +171,7 @@ fahrtreppe,019-63,20,Bonner Wall,50.91592,6.96098,1,ok,2026-12-17T21:20Z
 fahrtreppe,019-64,20,Bonner Wall,50.91627,6.96088,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-55,7,Appellhofplatz,50.94011,6.95055,1,ok,2026-12-17T21:20Z
 fahrtreppe,021-56,7,Appellhofplatz,50.94023,6.95036,1,ok,2026-12-17T21:20Z
-fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,ok,2026-12-17T21:20Z
+fahrtreppe,021-57,7,Appellhofplatz,50.93917,6.95068,1,defekt,2026-12-17T21:20Z
 fahrtreppe,021-58,7,Appellhofplatz,50.93917,6.95048,1,defekt,2026-12-17T21:20Z
 fahrtreppe,022-51,7,Appellhofplatz,50.94165,6.9506,1,ok,2026-12-17T21:20Z
 fahrtreppe,022-52,7,Appellhofplatz,50.94112,6.95087,1,ok,2026-12-17T21:20Z
@@ -235,7 +235,7 @@ fahrtreppe,091-51,512,Kalk Post,50.93741,6.99873,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-52,512,Kalk Post,50.93766,6.99879,1,defekt,2026-12-17T21:20Z
 fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,ok,2026-12-17T21:20Z
-fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
+fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
@@ -303,7 +303,7 @@ fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
