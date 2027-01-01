@@ -34,7 +34,7 @@ aufzug,034-03,2,Neumarkt,50.93581,6.94878,1,ok,2026-12-17T21:20Z
 aufzug,034-04,2,Neumarkt,50.93655,6.94886,1,ok,2026-12-17T21:20Z
 aufzug,042-01,384,Heimersdorf,51.01235,6.90655,1,ok,2026-12-17T21:20Z
 aufzug,042-02,384,Heimersdorf,51.01231,6.9064,1,ok,2026-12-17T21:20Z
-aufzug,060-01,570,Mülheim Wiener Platz,50.96156,7.00526,1,ok,2026-12-17T21:20Z
+aufzug,060-01,570,Mülheim Wiener Platz,50.96156,7.00526,1,defekt,2026-12-17T21:20Z
 aufzug,060-02,570,Mülheim Wiener Platz,50.96185,7.00424,1,ok,2026-12-17T21:20Z
 aufzug,061-01,572,Bf Mülheim,50.95698,7.01284,1,ok,2026-12-17T21:20Z
 aufzug,061-02,572,Bf Mülheim,50.95722,7.01206,1,ok,2026-12-17T21:20Z
@@ -310,7 +310,7 @@ fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T2
 fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,defekt,2026-12-17T21:20Z
+fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-60,251,Venloer Str./Gürtel,50.95034,6.91649,1,ok,2026-12-17T21:20Z
 fahrtreppe,157-51,237,Körnerstr.,50.94847,6.92011,1,ok,2026-12-17T21:20Z
