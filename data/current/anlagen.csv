@@ -237,7 +237,7 @@ fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
-fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
+fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-54,513,Kalk Kapelle,50.9391,7.00859,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,ok,2026-12-17T21:20Z
@@ -272,7 +272,7 @@ fahrtreppe,142-61,30,Friesenplatz,50.94043,6.93994,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-62,30,Friesenplatz,50.9404,6.93992,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-63,30,Friesenplatz,50.94035,6.94015,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-64,30,Friesenplatz,50.94035,6.94013,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-65,30,Friesenplatz,50.94038,6.93971,1,ok,2026-12-17T21:20Z
+fahrtreppe,142-65,30,Friesenplatz,50.94038,6.93971,1,defekt,2026-12-17T21:20Z
 fahrtreppe,142-66,30,Friesenplatz,50.94039,6.93967,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-67,30,Friesenplatz,50.94075,6.93986,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-68,30,Friesenplatz,50.94075,6.9399,1,ok,2026-12-17T21:20Z
@@ -303,7 +303,7 @@ fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,defekt,2026-12-17T21:20Z
+fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-53,251,Venloer Str./Gürtel,50.95105,6.91543,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T21:20Z
