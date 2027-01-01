@@ -67,7 +67,7 @@ aufzug,159-02,867,Hans-Böckler-Platz/Bf West,50.94319,6.93364,1,ok,2026-12-17T2
 fahrtreppe,001-51,36,Hansaring,50.94841,6.95086,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-52,36,Hansaring,50.94852,6.95075,1,defekt,2026-12-17T21:20Z
 fahrtreppe,001-53,36,Hansaring,50.94891,6.95217,1,ok,2026-12-17T21:20Z
-fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,defekt,2026-12-17T21:20Z
+fahrtreppe,001-54,36,Hansaring,50.94899,6.95209,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-51,35,Ebertplatz,50.95014,6.95822,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-52,35,Ebertplatz,50.95092,6.95848,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-53,35,Ebertplatz,50.95102,6.95857,1,ok,2026-12-17T21:20Z
@@ -75,7 +75,7 @@ fahrtreppe,002-55,35,Ebertplatz,50.9512,6.95941,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-56,35,Ebertplatz,50.95115,6.95958,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-59,35,Ebertplatz,50.95038,6.95906,1,ok,2026-12-17T21:20Z
 fahrtreppe,002-60,35,Ebertplatz,50.95045,6.95882,1,ok,2026-12-17T21:20Z
-fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,defekt,2026-12-17T21:20Z
+fahrtreppe,002-62,35,Ebertplatz,50.95111,6.95966,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-51,34,Reichenspergerplatz,50.95419,6.96444,1,ok,2026-12-17T21:20Z
 fahrtreppe,003-52,34,Reichenspergerplatz,50.95406,6.96457,1,ok,2026-12-17T21:20Z
 fahrtreppe,005-51,305,Lohsestr.,50.95852,6.95496,1,ok,2026-12-17T21:20Z
@@ -107,7 +107,7 @@ fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
-fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
@@ -184,7 +184,7 @@ fahrtreppe,034-54,2,Neumarkt,50.9364,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-55,2,Neumarkt,50.93645,6.94916,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-56,2,Neumarkt,50.93555,6.94913,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-57,2,Neumarkt,50.9355,6.94891,1,ok,2026-12-17T21:20Z
-fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,ok,2026-12-17T21:20Z
+fahrtreppe,034-58,2,Neumarkt,50.93568,6.94861,1,defekt,2026-12-17T21:20Z
 fahrtreppe,034-59,2,Neumarkt,50.93581,6.94866,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-60,2,Neumarkt,50.93474,6.94956,1,ok,2026-12-17T21:20Z
 fahrtreppe,034-61,2,Neumarkt,50.93469,6.94933,1,ok,2026-12-17T21:20Z
@@ -252,7 +252,7 @@ fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
+fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,defekt,2026-12-17T21:20Z
@@ -272,7 +272,7 @@ fahrtreppe,142-61,30,Friesenplatz,50.94043,6.93994,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-62,30,Friesenplatz,50.9404,6.93992,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-63,30,Friesenplatz,50.94035,6.94015,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-64,30,Friesenplatz,50.94035,6.94013,1,ok,2026-12-17T21:20Z
-fahrtreppe,142-65,30,Friesenplatz,50.94038,6.93971,1,defekt,2026-12-17T21:20Z
+fahrtreppe,142-65,30,Friesenplatz,50.94038,6.93971,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-66,30,Friesenplatz,50.94039,6.93967,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-67,30,Friesenplatz,50.94075,6.93986,1,ok,2026-12-17T21:20Z
 fahrtreppe,142-68,30,Friesenplatz,50.94075,6.9399,1,ok,2026-12-17T21:20Z
@@ -310,7 +310,7 @@ fahrtreppe,156-54,251,Venloer Str./Gürtel,50.95103,6.9154,1,defekt,2026-12-17T2
 fahrtreppe,156-55,251,Venloer Str./Gürtel,50.95034,6.91638,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-56,251,Venloer Str./Gürtel,50.9501,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-57,251,Venloer Str./Gürtel,50.95001,6.91668,1,ok,2026-12-17T21:20Z
-fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,ok,2026-12-17T21:20Z
+fahrtreppe,156-58,251,Venloer Str./Gürtel,50.95008,6.91702,1,defekt,2026-12-17T21:20Z
 fahrtreppe,156-59,251,Venloer Str./Gürtel,50.95035,6.9165,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-60,251,Venloer Str./Gürtel,50.95034,6.91649,1,ok,2026-12-17T21:20Z
 fahrtreppe,157-51,237,Körnerstr.,50.94847,6.92011,1,ok,2026-12-17T21:20Z
