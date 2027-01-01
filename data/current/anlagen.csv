@@ -107,7 +107,7 @@ fahrtreppe,011-56,752,Dom/Hbf,50.94169,6.9566,1,ok,2026-12-17T21:20Z
 fahrtreppe,011-57,752,Dom/Hbf,50.94154,6.95636,1,defekt,2026-12-17T21:20Z
 fahrtreppe,011-58,752,Dom/Hbf,50.94222,6.95827,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-51,9,Breslauer Platz/Hbf,50.94387,6.95923,1,defekt,2026-12-17T21:20Z
-fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,defekt,2026-12-17T21:20Z
+fahrtreppe,012-52,9,Breslauer Platz/Hbf,50.94386,6.9592,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-53,9,Breslauer Platz/Hbf,50.945,6.95769,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-54,9,Breslauer Platz/Hbf,50.94501,6.95771,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
@@ -237,7 +237,7 @@ fahrtreppe,091-53,512,Kalk Post,50.93766,6.99832,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-54,512,Kalk Post,50.93742,6.99842,1,ok,2026-12-17T21:20Z
 fahrtreppe,091-55,512,Kalk Post,50.93763,6.99837,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-51,513,Kalk Kapelle,50.93891,7.0089,1,ok,2026-12-17T21:20Z
-fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,defekt,2026-12-17T21:20Z
+fahrtreppe,092-52,513,Kalk Kapelle,50.93867,7.0085,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-53,513,Kalk Kapelle,50.93913,7.00857,1,defekt,2026-12-17T21:20Z
 fahrtreppe,092-54,513,Kalk Kapelle,50.9391,7.00859,1,ok,2026-12-17T21:20Z
 fahrtreppe,092-55,513,Kalk Kapelle,50.93875,7.00843,1,ok,2026-12-17T21:20Z
@@ -252,7 +252,7 @@ fahrtreppe,141-51,27,Rudolfplatz,50.93629,6.9388,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-52,27,Rudolfplatz,50.93629,6.93885,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-53,27,Rudolfplatz,50.93646,6.93916,1,defekt,2026-12-17T21:20Z
 fahrtreppe,141-54,27,Rudolfplatz,50.93646,6.93921,1,ok,2026-12-17T21:20Z
-fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,defekt,2026-12-17T21:20Z
+fahrtreppe,141-55,27,Rudolfplatz,50.93603,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-56,27,Rudolfplatz,50.93669,6.9388,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-57,27,Rudolfplatz,50.93655,6.93931,1,ok,2026-12-17T21:20Z
 fahrtreppe,141-58,27,Rudolfplatz,50.93659,6.93932,1,defekt,2026-12-17T21:20Z
