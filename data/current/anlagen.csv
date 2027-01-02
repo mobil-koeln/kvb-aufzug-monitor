@@ -114,7 +114,7 @@ fahrtreppe,012-55,9,Breslauer Platz/Hbf,50.94485,6.95841,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-61,9,Breslauer Platz/Hbf,50.94407,6.95932,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-62,9,Breslauer Platz/Hbf,50.94405,6.9593,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-63,9,Breslauer Platz/Hbf,50.94426,6.95871,1,ok,2026-12-17T21:20Z
-fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,ok,2026-12-17T21:20Z
+fahrtreppe,012-64,9,Breslauer Platz/Hbf,50.94424,6.95866,1,defekt,2026-12-17T21:20Z
 fahrtreppe,012-65,9,Breslauer Platz/Hbf,50.94485,6.95792,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-66,9,Breslauer Platz/Hbf,50.94486,6.95794,1,ok,2026-12-17T21:20Z
 fahrtreppe,012-67,9,Breslauer Platz/Hbf,50.94453,6.95864,1,ok,2026-12-17T21:20Z
@@ -206,7 +206,7 @@ fahrtreppe,060-56,570,Mülheim Wiener Platz,50.96167,7.00413,1,ok,2026-12-17T21:
 fahrtreppe,060-57,570,Mülheim Wiener Platz,50.9623,7.00395,1,ok,2026-12-17T21:20Z
 fahrtreppe,061-51,572,Bf Mülheim,50.95731,7.01184,1,ok,2026-12-17T21:20Z
 fahrtreppe,061-52,572,Bf Mülheim,50.95728,7.01181,1,defekt,2026-12-17T21:20Z
-fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,ok,2026-12-17T21:20Z
+fahrtreppe,061-53,572,Bf Mülheim,50.95707,7.01263,1,defekt,2026-12-17T21:20Z
 fahrtreppe,061-54,572,Bf Mülheim,50.95705,7.01263,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-51,1,Heumarkt,50.93566,6.96028,1,ok,2026-12-17T21:20Z
 fahrtreppe,081-52,1,Heumarkt,50.93562,6.95954,1,defekt,2026-12-17T21:20Z
