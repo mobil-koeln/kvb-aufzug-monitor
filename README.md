@@ -1,7 +1,7 @@
 # KVB-Aufzug-Monitor · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-2.%20Januar%202027%2C%2016%3A22%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 2. Januar 2027, 16:22 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-2%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 2 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-40%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 40 von 264"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-2.%20Januar%202027%2C%2016%3A37%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 2. Januar 2027, 16:37 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-2%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 2 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-40%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 40 von 264"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
@@ -22,7 +22,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/5c54032b82f0e92a4680e56fd34d4b4523131af3/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0578748613ab5f6ac30ad0d2923176ae97ff2193/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
 </p>
 
@@ -41,8 +41,8 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Beendete Störungen an Fahrtreppen seit Beginn | 268 |
 | … typische Dauer (Median) | 4 Std. |
 | Haltestellen mit Aufzug oder Fahrtreppe | 42 |
-| Abrufe seit Beginn (17. Dezember 2026) | 1.577 |
-| … davon brauchbar | 1.415 |
+| Abrufe seit Beginn (17. Dezember 2026) | 1.578 |
+| … davon brauchbar | 1.416 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -50,7 +50,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Was ist gerade gestört?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/5c54032b82f0e92a4680e56fd34d4b4523131af3/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0578748613ab5f6ac30ad0d2923176ae97ff2193/docs/images/karte.svg" width="800"
        alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
 </p>
 
@@ -118,7 +118,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie lange dauert es?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/5c54032b82f0e92a4680e56fd34d4b4523131af3/docs/images/dauer.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0578748613ab5f6ac30ad0d2923176ae97ff2193/docs/images/dauer.svg" width="800"
        alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
 </p>
 
@@ -157,7 +157,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie zuverlässig sind die Haltestellen?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/5c54032b82f0e92a4680e56fd34d4b4523131af3/docs/images/verfuegbarkeit.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0578748613ab5f6ac30ad0d2923176ae97ff2193/docs/images/verfuegbarkeit.svg" width="800"
        alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
 </p>
 
@@ -179,16 +179,16 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Poststr. | 2 | 99,8 % | 1 | 0,0 % |
 | Bf Deutz/Messe | 3 | 98,1 % | 14 | 63,8 % |
 | Dom/Hbf | 4 | 74,6 % | 8 | 71,1 % |
-| Breslauer Platz/Hbf | 2 | 96,4 % | 12 | 70,7 % |
+| Breslauer Platz/Hbf | 2 | 96,4 % | 12 | 70,8 % |
 | Rudolfplatz | 2 | 100,0 % | 10 | 69,5 % |
 | Amsterdamer Str./Gürtel | 2 | 100,0 % | 2 | 49,8 % |
 | Vingst | 2 | 100,0 % | 2 | 50,0 % |
 | Kalk Post | 2 | 100,0 % | 5 | 67,6 % |
 | Severinstr. | 4 | 100,0 % | 7 | 67,1 % |
-| Mülheim Wiener Platz | 2 | 96,7 % | 7 | 75,7 % |
+| Mülheim Wiener Platz | 2 | 96,7 % | 7 | 75,8 % |
 | Piusstr. | 1 | 100,0 % | 4 | 76,8 % |
 | Appellhofplatz | 2 | 99,9 % | 8 | 77,1 % |
-| Hans-Böckler-Platz/Bf West | 2 | 94,2 % | 7 | 78,4 % |
+| Hans-Böckler-Platz/Bf West | 2 | 94,3 % | 7 | 78,4 % |
 | Chlodwigplatz | 1 | 96,6 % | 11 | 80,6 % |
 | Kalk Kapelle | 2 | 99,8 % | 6 | 77,5 % |
 | Venloer Str./Gürtel | 1 | 99,7 % | 10 | 85,0 % |
@@ -199,7 +199,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Florastr. | 2 | 99,9 % | 8 | 92,1 % |
 | Heumarkt | 2 | 99,2 % | 19 | 93,7 % |
 | Neusser Str./Gürtel | 2 | 93,5 % | 6 | 95,4 % |
-| Ebertplatz | 2 | 100,0 % | 8 | 94,1 % |
+| Ebertplatz | 2 | 100,0 % | 8 | 94,2 % |
 | Kartäuserhof | 1 | 93,1 % | 6 | 96,2 % |
 | Rochusplatz | 1 | 100,0 % | 7 | 96,9 % |
 | Geldernstr./Parkgürtel | – | – | 4 | 97,9 % |
@@ -220,7 +220,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/5c54032b82f0e92a4680e56fd34d4b4523131af3/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/0578748613ab5f6ac30ad0d2923176ae97ff2193/docs/images/verlauf.svg" width="800"
        alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
 </p>
 
@@ -230,7 +230,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verlauf -->
 | Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
 | :--- | ---: | ---: | ---: |
-| Sa 2.1. | 4,9 % | 15,7 % | 62 |
+| Sa 2.1. | 4,9 % | 15,7 % | 63 |
 | Fr 1.1. | 2,9 % | 14,9 % | 92 |
 | Do 31.12. | 2,5 % | 14,3 % | 95 |
 | Mi 30.12. | 4,2 % | 15,3 % | 92 |
