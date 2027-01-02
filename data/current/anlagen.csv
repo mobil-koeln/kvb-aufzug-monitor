@@ -26,7 +26,7 @@ aufzug,019-01,20,Bonner Wall,50.9161,6.96094,1,ok,2026-12-17T21:20Z
 aufzug,019-02,20,Bonner Wall,50.91612,6.96118,1,ok,2026-12-17T21:20Z
 aufzug,021-01,7,Appellhofplatz,50.93945,6.95065,1,ok,2026-12-17T21:20Z
 aufzug,021-02,7,Appellhofplatz,50.93956,6.95044,1,ok,2026-12-17T21:20Z
-aufzug,033-01,3,Poststr.,50.93206,6.95007,1,ok,2026-12-17T21:20Z
+aufzug,033-01,3,Poststr.,50.93206,6.95007,1,defekt,2026-12-17T21:20Z
 aufzug,033-02,3,Poststr.,50.93206,6.94994,1,ok,2026-12-17T21:20Z
 aufzug,034-01,2,Neumarkt,50.93539,6.94925,1,ok,2026-12-17T21:20Z
 aufzug,034-02,2,Neumarkt,50.93533,6.94895,1,ok,2026-12-17T21:20Z
@@ -301,7 +301,7 @@ fahrtreppe,155-51,255,Leyendeckerstr.,50.9545,6.90985,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-52,255,Leyendeckerstr.,50.95447,6.90982,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-53,255,Leyendeckerstr.,50.95493,6.90851,1,ok,2026-12-17T21:20Z
 fahrtreppe,155-54,255,Leyendeckerstr.,50.95439,6.90971,1,ok,2026-12-17T21:20Z
-fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,ok,2026-12-17T21:20Z
+fahrtreppe,155-55,255,Leyendeckerstr.,50.95443,6.91019,1,defekt,2026-12-17T21:20Z
 fahrtreppe,155-56,255,Leyendeckerstr.,50.95497,6.90814,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-51,251,Venloer Str./Gürtel,50.9512,6.91556,1,ok,2026-12-17T21:20Z
 fahrtreppe,156-52,251,Venloer Str./Gürtel,50.95117,6.91557,1,ok,2026-12-17T21:20Z
