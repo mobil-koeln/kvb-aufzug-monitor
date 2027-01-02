@@ -1,8 +1,8 @@
 {
   "inventory_day": "2027-01-02",
   "last_ok": {
-    "aufzug": "2027-01-02T03:22Z",
-    "fahrtreppe": "2027-01-02T03:22Z"
+    "aufzug": "2027-01-02T03:52Z",
+    "fahrtreppe": "2027-01-02T03:52Z"
   },
-  "last_run": "2027-01-02T03:37Z"
+  "last_run": "2027-01-02T03:52Z"
 }

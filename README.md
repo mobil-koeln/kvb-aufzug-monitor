@@ -1,7 +1,7 @@
 # KVB-Aufzug-Monitor · Köln
 
 <!-- generated:lastrun -->
-<p align="center"><img src="https://img.shields.io/badge/Stand-2.%20Januar%202027%2C%2004%3A22%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 2. Januar 2027, 04:22 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-4%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 4 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-43%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 43 von 264"></p>
+<p align="center"><img src="https://img.shields.io/badge/Stand-2.%20Januar%202027%2C%2004%3A52%20Uhr-E2001A?style=for-the-badge&labelColor=111111" alt="Stand: 2. Januar 2027, 04:52 Uhr"> <img src="https://img.shields.io/badge/Aufz%C3%BCge%20gest%C3%B6rt-4%20von%2065-333333?style=for-the-badge&labelColor=111111" alt="Aufzüge gestört: 4 von 65"> <img src="https://img.shields.io/badge/Fahrtreppen%20gest%C3%B6rt-43%20von%20264-333333?style=for-the-badge&labelColor=111111" alt="Fahrtreppen gestört: 43 von 264"></p>
 <!-- /generated:lastrun -->
 
 Ein offenes Datenprodukt zu den **Aufzügen und Fahrtreppen der KVB in Köln**. Die KVB veröffentlicht, welche Anlagen
@@ -22,7 +22,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Auf einen Blick
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/c13b6bce823ef62e260b0a5accfa645e3930a1c0/docs/images/auf-einen-blick.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/e257df2c57f90d091ced8044f10b284ffb4d674c/docs/images/auf-einen-blick.svg" width="800"
        alt="Übersichtskarte: gestörte Aufzüge, gestörte Fahrtreppen, Verfügbarkeit der Aufzüge und die längste laufende Aufzugstörung">
 </p>
 
@@ -41,8 +41,8 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Beendete Störungen an Fahrtreppen seit Beginn | 259 |
 | … typische Dauer (Median) | 4 Std. |
 | Haltestellen mit Aufzug oder Fahrtreppe | 42 |
-| Abrufe seit Beginn (17. Dezember 2026) | 1.530 |
-| … davon brauchbar | 1.372 |
+| Abrufe seit Beginn (17. Dezember 2026) | 1.531 |
+| … davon brauchbar | 1.373 |
 <!-- /generated:kennzahlen -->
 
 </details>
@@ -50,7 +50,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Was ist gerade gestört?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/c13b6bce823ef62e260b0a5accfa645e3930a1c0/docs/images/karte.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/e257df2c57f90d091ced8044f10b284ffb4d674c/docs/images/karte.svg" width="800"
        alt="Karte von Köln mit nummerierten Haltestellen, an denen Aufzüge oder Fahrtreppen gestört sind, daneben je Haltestelle die Zahl der gestörten Anlagen">
 </p>
 
@@ -60,9 +60,9 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Haltestelle | Aufzug | gestört seit | Dauer bisher |
 | :--- | :--- | :--- | ---: |
 | Dom/Hbf | `011-04` | vor Do 17.12., 22:20 Uhr | mindestens 15 Tage |
-| Mülheim Wiener Platz | `060-01` | Fr 1.1., 15:22 Uhr | 13 Std. |
+| Mülheim Wiener Platz | `060-01` | Fr 1.1., 15:22 Uhr | 14 Std. |
 | Bensberg | `100-01` | Fr 1.1., 18:37 Uhr | 10 Std. |
-| Heumarkt | `014-01` | Sa 2.1., 03:22 Uhr | 1 Std. |
+| Heumarkt | `014-01` | Sa 2.1., 03:22 Uhr | 2 Std. |
 <!-- /generated:aufzug-gestoert -->
 
 ### Fahrtreppen
@@ -115,7 +115,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 | Hansaring | `001-54` | Fr 1.1., 23:37 Uhr | 5 Std. |
 | Venloer Str./Gürtel | `156-51` | Fr 1.1., 23:37 Uhr | 5 Std. |
 | Venloer Str./Gürtel | `156-58` | Fr 1.1., 23:37 Uhr | 5 Std. |
-| Bensberg | `100-52` | Sa 2.1., 03:22 Uhr | 1 Std. |
+| Bensberg | `100-52` | Sa 2.1., 03:22 Uhr | 2 Std. |
 <!-- /generated:fahrtreppe-gestoert -->
 
 </details>
@@ -123,7 +123,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie lange dauert es?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/c13b6bce823ef62e260b0a5accfa645e3930a1c0/docs/images/dauer.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/e257df2c57f90d091ced8044f10b284ffb4d674c/docs/images/dauer.svg" width="800"
        alt="Balkendiagramm der längsten laufenden Störungen an Aufzügen und Fahrtreppen, dazu die typische Dauer beendeter Störungen">
 </p>
 
@@ -162,7 +162,7 @@ Störung beginnt und wie lange sie dauert**, und erzeugt diese Seite neu.
 ## Wie zuverlässig sind die Haltestellen?
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/c13b6bce823ef62e260b0a5accfa645e3930a1c0/docs/images/verfuegbarkeit.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/e257df2c57f90d091ced8044f10b284ffb4d674c/docs/images/verfuegbarkeit.svg" width="800"
        alt="Balkendiagramm der Haltestellen mit der niedrigsten Verfügbarkeit, getrennt nach Aufzügen und Fahrtreppen">
 </p>
 
@@ -177,10 +177,10 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Haltestelle | Aufzüge | verfügbar | Fahrtreppen | verfügbar |
 | :--- | ---: | ---: | ---: | ---: |
 | Escher Str. | – | – | 2 | 48,6 % |
-| Bensberg | 1 | 92,6 % | 2 | 46,7 % |
+| Bensberg | 1 | 92,4 % | 2 | 46,6 % |
 | Christophstr./Mediapark | 2 | 96,5 % | 4 | 47,3 % |
 | Fuldaer Str. | – | – | 2 | 63,8 % |
-| Hansaring | 2 | 100,0 % | 4 | 47,9 % |
+| Hansaring | 2 | 100,0 % | 4 | 47,8 % |
 | Poststr. | 2 | 100,0 % | 1 | 0,0 % |
 | Bf Deutz/Messe | 3 | 98,1 % | 14 | 63,5 % |
 | Dom/Hbf | 4 | 74,6 % | 8 | 71,0 % |
@@ -193,7 +193,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Mülheim Wiener Platz | 2 | 98,2 % | 7 | 75,4 % |
 | Appellhofplatz | 2 | 100,0 % | 8 | 76,8 % |
 | Piusstr. | 1 | 100,0 % | 4 | 76,9 % |
-| Chlodwigplatz | 1 | 96,4 % | 11 | 80,3 % |
+| Chlodwigplatz | 1 | 96,5 % | 11 | 80,3 % |
 | Hans-Böckler-Platz/Bf West | 2 | 94,1 % | 7 | 78,1 % |
 | Kalk Kapelle | 2 | 99,8 % | 6 | 77,3 % |
 | Venloer Str./Gürtel | 1 | 99,7 % | 10 | 85,2 % |
@@ -202,11 +202,11 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 | Bf Mülheim | 2 | 100,0 % | 4 | 85,8 % |
 | Neumarkt | 4 | 99,2 % | 10 | 88,6 % |
 | Florastr. | 2 | 99,9 % | 8 | 91,9 % |
-| Heumarkt | 2 | 99,9 % | 19 | 93,7 % |
+| Heumarkt | 2 | 99,8 % | 19 | 93,7 % |
 | Neusser Str./Gürtel | 2 | 93,2 % | 6 | 95,3 % |
 | Ebertplatz | 2 | 100,0 % | 8 | 94,0 % |
 | Kartäuserhof | 1 | 92,9 % | 6 | 96,0 % |
-| Rochusplatz | 1 | 100,0 % | 7 | 96,7 % |
+| Rochusplatz | 1 | 100,0 % | 7 | 96,8 % |
 | Geldernstr./Parkgürtel | – | – | 4 | 97,8 % |
 | Rathaus | 1 | 100,0 % | 5 | 98,0 % |
 | Deutz Technische Hochschule | – | – | 4 | 98,4 % |
@@ -225,7 +225,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 ## Verlauf
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/c13b6bce823ef62e260b0a5accfa645e3930a1c0/docs/images/verlauf.svg" width="800"
+  <img src="https://raw.githubusercontent.com/mobil-koeln/kvb-aufzug-monitor/e257df2c57f90d091ced8044f10b284ffb4d674c/docs/images/verlauf.svg" width="800"
        alt="Zwei Balkendiagramme: mittlerer Anteil gestörter Aufzüge und gestörter Fahrtreppen je Tag">
 </p>
 
@@ -235,7 +235,7 @@ Auch eine geplante Wartung oder Sanierung kann darin stecken.
 <!-- generated:verlauf -->
 | Tag | Aufzüge gestört | Fahrtreppen gestört | Abrufe |
 | :--- | ---: | ---: | ---: |
-| Sa 2.1. | 5,1 % | 16,0 % | 19 |
+| Sa 2.1. | 5,2 % | 16,0 % | 20 |
 | Fr 1.1. | 2,9 % | 14,9 % | 92 |
 | Do 31.12. | 2,5 % | 14,3 % | 95 |
 | Mi 30.12. | 4,2 % | 15,3 % | 92 |
